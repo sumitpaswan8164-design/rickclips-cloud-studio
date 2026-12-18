@@ -34,7 +34,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: render-${{ github.ref }}-${{ inputs.composition }}
+  group: render-${{ github.ref }}-${{ inputs.composition }}-${{ inputs.frames }}
   cancel-in-progress: false
 
 jobs:

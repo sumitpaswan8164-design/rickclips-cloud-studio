@@ -1,0 +1,598 @@
+{
+  "slug": "my-short",
+  "title": "What If Goku Was in Avengers: Doomsday?",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "s1",
+      "kind": "canvas",
+      "palette": "day",
+      "title": "Hook: Doom's big plan",
+      "camera": "push",
+      "caption": "Doctor Doom had a plan to end every universe.",
+      "seed": 11,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 13,
+          "mood": "shout",
+          "hat": "hood",
+          "prop": "orb",
+          "x": 0.035,
+          "h": 0.64,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "flat",
+          "hat": "cap",
+          "prop": "shield",
+          "x": 0.37,
+          "h": 0.58,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        },
+        {
+          "seed": 31,
+          "mood": "flat",
+          "hat": "none",
+          "hair": "short",
+          "hairColor": "#ecd08a",
+          "prop": "hammer",
+          "x": 0.68,
+          "h": 0.6,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#efc8a4",
+            "shirt": "#3b4252",
+            "shirtShade": "#2a303d",
+            "pants": "#6e2a2f",
+            "pantsShade": "#512025",
+            "hat": "#3b4252",
+            "hatShade": "#2a303d",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 0,
+      "to": 300
+    },
+    {
+      "id": "s2",
+      "kind": "3d",
+      "palette": "day",
+      "title": "Setup: a wild Goku appears",
+      "camera": "push",
+      "caption": "Then Goku showed up, looking for a tournament.",
+      "seed": 14,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 5,
+          "outfit": "gi",
+          "mood": "smile",
+          "hat": "none",
+          "hair": "spiky",
+          "prop": "none",
+          "x": 0.34,
+          "h": 0.7,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#f2c9a0",
+            "shirt": "#f28c28",
+            "shirtShade": "#c96a16",
+            "pants": "#2f5fa8",
+            "pantsShade": "#244a85",
+            "hat": "#f28c28",
+            "hatShade": "#c96a16",
+            "accent": "#ffd84a"
+          }
+        },
+        {
+          "seed": 13,
+          "mood": "flat",
+          "hat": "hood",
+          "prop": "none",
+          "x": 0.7,
+          "h": 0.6,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "flat",
+          "hat": "cap",
+          "prop": "shield",
+          "x": 0.04,
+          "h": 0.52,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 300,
+      "to": 600
+    },
+    {
+      "id": "s3",
+      "kind": "canvas",
+      "palette": "dusk",
+      "title": "Escalation: the monologue",
+      "camera": "orbit",
+      "caption": "Doom gave a very long villain speech.",
+      "seed": 17,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 13,
+          "mood": "shout",
+          "hat": "hood",
+          "prop": "orb",
+          "x": 0.05,
+          "h": 0.66,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 5,
+          "outfit": "gi",
+          "mood": "smile",
+          "hat": "none",
+          "hair": "spiky",
+          "prop": "none",
+          "x": 0.36,
+          "h": 0.68,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#f2c9a0",
+            "shirt": "#f28c28",
+            "shirtShade": "#c96a16",
+            "pants": "#2f5fa8",
+            "pantsShade": "#244a85",
+            "hat": "#f28c28",
+            "hatShade": "#c96a16",
+            "accent": "#ffd84a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "flat",
+          "hat": "cap",
+          "prop": "shield",
+          "x": 0.7,
+          "h": 0.54,
+          "bottom": 0.02,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 600,
+      "to": 900
+    },
+    {
+      "id": "s4",
+      "kind": "3d",
+      "palette": "dusk",
+      "title": "Turn: one punch",
+      "camera": "pan",
+      "caption": "Doom said yes. That was his first mistake.",
+      "seed": 20,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 5,
+          "outfit": "gi",
+          "mood": "shout",
+          "hat": "none",
+          "hair": "spiky",
+          "aura": true,
+          "prop": "none",
+          "x": 0.12,
+          "h": 0.72,
+          "bottom": 0.02,
+          "palette": {
+            "skin": "#f2c9a0",
+            "shirt": "#f28c28",
+            "shirtShade": "#c96a16",
+            "pants": "#2f5fa8",
+            "pantsShade": "#244a85",
+            "hat": "#f28c28",
+            "hatShade": "#c96a16",
+            "accent": "#ffd84a"
+          }
+        },
+        {
+          "seed": 13,
+          "mood": "shout",
+          "hat": "hood",
+          "prop": "orb",
+          "x": 0.63,
+          "h": 0.64,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "flat",
+          "hat": "cap",
+          "prop": "shield",
+          "x": 0.42,
+          "h": 0.5,
+          "bottom": 0.02,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 900,
+      "to": 1200
+    },
+    {
+      "id": "s5",
+      "kind": "canvas",
+      "palette": "night",
+      "title": "Twist: warm-up break",
+      "camera": "push",
+      "caption": "Doom's machine needed ten minutes to charge.",
+      "seed": 23,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 13,
+          "mood": "flat",
+          "hat": "hood",
+          "prop": "none",
+          "x": 0.045,
+          "h": 0.6,
+          "bottom": 0.03,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 5,
+          "outfit": "gi",
+          "mood": "shout",
+          "hat": "none",
+          "hair": "spiky",
+          "aura": true,
+          "prop": "none",
+          "x": 0.35,
+          "h": 0.68,
+          "bottom": 0.02,
+          "palette": {
+            "skin": "#f2c9a0",
+            "shirt": "#f28c28",
+            "shirtShade": "#c96a16",
+            "pants": "#2f5fa8",
+            "pantsShade": "#244a85",
+            "hat": "#f28c28",
+            "hatShade": "#c96a16",
+            "accent": "#ffd84a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "flat",
+          "hat": "cap",
+          "prop": "shield",
+          "x": 0.7,
+          "h": 0.52,
+          "bottom": 0.02,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 1200,
+      "to": 1500
+    },
+    {
+      "id": "s6",
+      "kind": "3d",
+      "palette": "night",
+      "title": "Payoff: snacks",
+      "camera": "pull",
+      "caption": "Doom's Doomsday became a sparring match.",
+      "seed": 26,
+      "weight": 1,
+      "cast": [
+        {
+          "seed": 13,
+          "mood": "flat",
+          "hat": "hood",
+          "prop": "none",
+          "x": 0.015,
+          "h": 0.52,
+          "bottom": 0.09,
+          "palette": {
+            "skin": "#9aa7ad",
+            "shirt": "#2f6b3a",
+            "shirtShade": "#1f4a28",
+            "pants": "#243c2c",
+            "pantsShade": "#182a1e",
+            "hat": "#3a7a46",
+            "hatShade": "#234f2c",
+            "accent": "#79e08a"
+          }
+        },
+        {
+          "seed": 5,
+          "outfit": "gi",
+          "mood": "smile",
+          "hat": "none",
+          "hair": "spiky",
+          "prop": "none",
+          "x": 0.245,
+          "h": 0.62,
+          "bottom": 0.09,
+          "palette": {
+            "skin": "#f2c9a0",
+            "shirt": "#f28c28",
+            "shirtShade": "#c96a16",
+            "pants": "#2f5fa8",
+            "pantsShade": "#244a85",
+            "hat": "#f28c28",
+            "hatShade": "#c96a16",
+            "accent": "#ffd84a"
+          }
+        },
+        {
+          "seed": 21,
+          "mood": "smile",
+          "hat": "cap",
+          "prop": "snacks",
+          "x": 0.535,
+          "h": 0.54,
+          "bottom": 0.08,
+          "palette": {
+            "skin": "#e9c3a1",
+            "shirt": "#365f9c",
+            "shirtShade": "#274777",
+            "pants": "#8a3036",
+            "pantsShade": "#642227",
+            "hat": "#2e4f8f",
+            "hatShade": "#223b6b",
+            "accent": "#d94b3d"
+          }
+        },
+        {
+          "seed": 31,
+          "mood": "smile",
+          "hat": "none",
+          "hair": "short",
+          "hairColor": "#ecd08a",
+          "prop": "snacks",
+          "x": 0.765,
+          "h": 0.54,
+          "bottom": 0.08,
+          "palette": {
+            "skin": "#efc8a4",
+            "shirt": "#3b4252",
+            "shirtShade": "#2a303d",
+            "pants": "#6e2a2f",
+            "pantsShade": "#512025",
+            "hat": "#3b4252",
+            "hatShade": "#2a303d",
+            "accent": "#d94b3d"
+          }
+        }
+      ],
+      "from": 1500,
+      "to": 1800
+    }
+  ],
+  "captions": [
+    {
+      "from": 15,
+      "to": 145,
+      "text": "Doctor Doom had a plan to end every universe."
+    },
+    {
+      "from": 162,
+      "to": 288,
+      "text": "The Avengers had forty-eight hours to stop him."
+    },
+    {
+      "from": 315,
+      "to": 445,
+      "text": "Then Goku showed up, looking for a tournament."
+    },
+    {
+      "from": 462,
+      "to": 588,
+      "text": "No invite. No plan. He just wanted a good fight."
+    },
+    {
+      "from": 615,
+      "to": 738,
+      "text": "Doom gave a very long villain speech."
+    },
+    {
+      "from": 756,
+      "to": 888,
+      "text": "Goku asked one question: 'Are you strong?'"
+    },
+    {
+      "from": 915,
+      "to": 1040,
+      "text": "Doom said yes. That was his first mistake."
+    },
+    {
+      "from": 1058,
+      "to": 1188,
+      "text": "The Avengers had a six-step plan. Goku had one punch."
+    },
+    {
+      "from": 1215,
+      "to": 1338,
+      "text": "Doom's machine needed ten minutes to charge."
+    },
+    {
+      "from": 1356,
+      "to": 1488,
+      "text": "Goku warmed up. The machine did not survive."
+    },
+    {
+      "from": 1515,
+      "to": 1638,
+      "text": "Doom's Doomsday became a sparring match."
+    },
+    {
+      "from": 1656,
+      "to": 1788,
+      "text": "The Avengers didn't save the day. They brought snacks."
+    }
+  ],
+  "audio": {
+    "music": "audio/my-short/bed.wav",
+    "musicVolume": 0.8,
+    "sfx": [
+      {
+        "src": "audio/my-short/pop.wav",
+        "from": 310,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short/hit.wav",
+        "from": 930,
+        "duration": 12,
+        "volume": 0.55
+      },
+      {
+        "src": "audio/my-short/hit.wav",
+        "from": 1000,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short/hit.wav",
+        "from": 1075,
+        "duration": 12,
+        "volume": 0.55
+      },
+      {
+        "src": "audio/my-short/hit.wav",
+        "from": 1150,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short/pop.wav",
+        "from": 1215,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short/pop.wav",
+        "from": 1310,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short/pop.wav",
+        "from": 1395,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short/thud.wav",
+        "from": 1460,
+        "duration": 16,
+        "volume": 0.65
+      },
+      {
+        "src": "audio/my-short/pop.wav",
+        "from": 1650,
+        "duration": 12,
+        "volume": 0.4
+      }
+    ]
+  }
+}

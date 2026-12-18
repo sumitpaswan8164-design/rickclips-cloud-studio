@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "createdAt": "2026-12-18T00:00:00.000Z",
-  "updatedAt": "2026-12-18T12:28:34.287Z",
+  "updatedAt": "2026-12-18T13:26:44.301Z",
   "productions": {
     "studio-smoke": {
       "slug": "studio-smoke",
@@ -229,6 +229,82 @@
         "problems": [
           "frames=10 expected=1800"
         ]
+      }
+    },
+    "my-short": {
+      "slug": "my-short",
+      "createdAt": "2026-12-18T13:06:22.709Z",
+      "title": "What If Goku Was in Avengers: Doomsday?",
+      "idea": "What if Goku from Dragon Ball was in Avengers: Doomsday",
+      "phase": "blender-ready",
+      "dir": "productions/my-short",
+      "updatedAt": "2026-12-18T13:26:44.298Z",
+      "totalFrames": 1800,
+      "planErrors": [],
+      "scenes": [
+        {
+          "id": "s1",
+          "kind": "canvas",
+          "from": 0,
+          "to": 300,
+          "palette": "day"
+        },
+        {
+          "id": "s2",
+          "kind": "3d",
+          "from": 300,
+          "to": 600,
+          "palette": "day"
+        },
+        {
+          "id": "s3",
+          "kind": "canvas",
+          "from": 600,
+          "to": 900,
+          "palette": "dusk"
+        },
+        {
+          "id": "s4",
+          "kind": "3d",
+          "from": 900,
+          "to": 1200,
+          "palette": "dusk"
+        },
+        {
+          "id": "s5",
+          "kind": "canvas",
+          "from": 1200,
+          "to": 1500,
+          "palette": "night"
+        },
+        {
+          "id": "s6",
+          "kind": "3d",
+          "from": 1500,
+          "to": 1800,
+          "palette": "night"
+        }
+      ],
+      "audio": {
+        "dir": "public/audio/my-short",
+        "music": "audio/my-short/bed.wav",
+        "seconds": 64
+      },
+      "assets": {
+        "characters": 19,
+        "captions": 12
+      },
+      "blender": {
+        "blend": "productions/my-short/blender/my-short.blend",
+        "preview": "productions/my-short/blender/previews/my-short_preview.png",
+        "engine": "workbench",
+        "objects": 102,
+        "frames": [
+          1,
+          1800
+        ],
+        "missingImages": 0,
+        "renderer": "BLENDER_WORKBENCH"
       }
     }
   }

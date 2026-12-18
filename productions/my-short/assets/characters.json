@@ -1,0 +1,379 @@
+[
+  {
+    "seed": 13,
+    "mood": "shout",
+    "hat": "hood",
+    "prop": "orb",
+    "x": 0.035,
+    "h": 0.64,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "flat",
+    "hat": "cap",
+    "prop": "shield",
+    "x": 0.37,
+    "h": 0.58,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 31,
+    "mood": "flat",
+    "hat": "none",
+    "hair": "short",
+    "hairColor": "#ecd08a",
+    "prop": "hammer",
+    "x": 0.68,
+    "h": 0.6,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#efc8a4",
+      "shirt": "#3b4252",
+      "shirtShade": "#2a303d",
+      "pants": "#6e2a2f",
+      "pantsShade": "#512025",
+      "hat": "#3b4252",
+      "hatShade": "#2a303d",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 5,
+    "outfit": "gi",
+    "mood": "smile",
+    "hat": "none",
+    "hair": "spiky",
+    "prop": "none",
+    "x": 0.34,
+    "h": 0.7,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#f2c9a0",
+      "shirt": "#f28c28",
+      "shirtShade": "#c96a16",
+      "pants": "#2f5fa8",
+      "pantsShade": "#244a85",
+      "hat": "#f28c28",
+      "hatShade": "#c96a16",
+      "accent": "#ffd84a"
+    }
+  },
+  {
+    "seed": 13,
+    "mood": "flat",
+    "hat": "hood",
+    "prop": "none",
+    "x": 0.7,
+    "h": 0.6,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "flat",
+    "hat": "cap",
+    "prop": "shield",
+    "x": 0.04,
+    "h": 0.52,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 13,
+    "mood": "shout",
+    "hat": "hood",
+    "prop": "orb",
+    "x": 0.05,
+    "h": 0.66,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 5,
+    "outfit": "gi",
+    "mood": "smile",
+    "hat": "none",
+    "hair": "spiky",
+    "prop": "none",
+    "x": 0.36,
+    "h": 0.68,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#f2c9a0",
+      "shirt": "#f28c28",
+      "shirtShade": "#c96a16",
+      "pants": "#2f5fa8",
+      "pantsShade": "#244a85",
+      "hat": "#f28c28",
+      "hatShade": "#c96a16",
+      "accent": "#ffd84a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "flat",
+    "hat": "cap",
+    "prop": "shield",
+    "x": 0.7,
+    "h": 0.54,
+    "bottom": 0.02,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 5,
+    "outfit": "gi",
+    "mood": "shout",
+    "hat": "none",
+    "hair": "spiky",
+    "aura": true,
+    "prop": "none",
+    "x": 0.12,
+    "h": 0.72,
+    "bottom": 0.02,
+    "palette": {
+      "skin": "#f2c9a0",
+      "shirt": "#f28c28",
+      "shirtShade": "#c96a16",
+      "pants": "#2f5fa8",
+      "pantsShade": "#244a85",
+      "hat": "#f28c28",
+      "hatShade": "#c96a16",
+      "accent": "#ffd84a"
+    }
+  },
+  {
+    "seed": 13,
+    "mood": "shout",
+    "hat": "hood",
+    "prop": "orb",
+    "x": 0.63,
+    "h": 0.64,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "flat",
+    "hat": "cap",
+    "prop": "shield",
+    "x": 0.42,
+    "h": 0.5,
+    "bottom": 0.02,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 13,
+    "mood": "flat",
+    "hat": "hood",
+    "prop": "none",
+    "x": 0.045,
+    "h": 0.6,
+    "bottom": 0.03,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 5,
+    "outfit": "gi",
+    "mood": "shout",
+    "hat": "none",
+    "hair": "spiky",
+    "aura": true,
+    "prop": "none",
+    "x": 0.35,
+    "h": 0.68,
+    "bottom": 0.02,
+    "palette": {
+      "skin": "#f2c9a0",
+      "shirt": "#f28c28",
+      "shirtShade": "#c96a16",
+      "pants": "#2f5fa8",
+      "pantsShade": "#244a85",
+      "hat": "#f28c28",
+      "hatShade": "#c96a16",
+      "accent": "#ffd84a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "flat",
+    "hat": "cap",
+    "prop": "shield",
+    "x": 0.7,
+    "h": 0.52,
+    "bottom": 0.02,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 13,
+    "mood": "flat",
+    "hat": "hood",
+    "prop": "none",
+    "x": 0.015,
+    "h": 0.52,
+    "bottom": 0.09,
+    "palette": {
+      "skin": "#9aa7ad",
+      "shirt": "#2f6b3a",
+      "shirtShade": "#1f4a28",
+      "pants": "#243c2c",
+      "pantsShade": "#182a1e",
+      "hat": "#3a7a46",
+      "hatShade": "#234f2c",
+      "accent": "#79e08a"
+    }
+  },
+  {
+    "seed": 5,
+    "outfit": "gi",
+    "mood": "smile",
+    "hat": "none",
+    "hair": "spiky",
+    "prop": "none",
+    "x": 0.245,
+    "h": 0.62,
+    "bottom": 0.09,
+    "palette": {
+      "skin": "#f2c9a0",
+      "shirt": "#f28c28",
+      "shirtShade": "#c96a16",
+      "pants": "#2f5fa8",
+      "pantsShade": "#244a85",
+      "hat": "#f28c28",
+      "hatShade": "#c96a16",
+      "accent": "#ffd84a"
+    }
+  },
+  {
+    "seed": 21,
+    "mood": "smile",
+    "hat": "cap",
+    "prop": "snacks",
+    "x": 0.535,
+    "h": 0.54,
+    "bottom": 0.08,
+    "palette": {
+      "skin": "#e9c3a1",
+      "shirt": "#365f9c",
+      "shirtShade": "#274777",
+      "pants": "#8a3036",
+      "pantsShade": "#642227",
+      "hat": "#2e4f8f",
+      "hatShade": "#223b6b",
+      "accent": "#d94b3d"
+    }
+  },
+  {
+    "seed": 31,
+    "mood": "smile",
+    "hat": "none",
+    "hair": "short",
+    "hairColor": "#ecd08a",
+    "prop": "snacks",
+    "x": 0.765,
+    "h": 0.54,
+    "bottom": 0.08,
+    "palette": {
+      "skin": "#efc8a4",
+      "shirt": "#3b4252",
+      "shirtShade": "#2a303d",
+      "pants": "#6e2a2f",
+      "pantsShade": "#512025",
+      "hat": "#3b4252",
+      "hatShade": "#2a303d",
+      "accent": "#d94b3d"
+    }
+  }
+]

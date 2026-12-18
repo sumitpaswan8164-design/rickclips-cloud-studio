@@ -1,0 +1,15 @@
+{
+  "scenes": {
+    "s1": "day",
+    "s2": "day",
+    "s3": "dusk",
+    "s4": "dusk",
+    "s5": "night",
+    "s6": "night"
+  },
+  "palettes": [
+    "day",
+    "dusk",
+    "night"
+  ]
+}
