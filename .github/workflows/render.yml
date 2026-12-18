@@ -106,7 +106,7 @@ jobs:
           OUT="output/final/${INPUT_COMPOSITION}_gha_${GITHUB_RUN_NUMBER}.mp4"
           mkdir -p output/final
           ARGS=(
-            "render" "remotion/index.jsx" "$INPUT_COMPOSITION" "$OUT"
+            "remotion" "render" "remotion/index.jsx" "$INPUT_COMPOSITION" "$OUT"
             "--codec=h264" "--crf=${INPUT_CRF}" "--pixel-format=yuv420p"
             "--image-format=png"
             "--concurrency=2" "--gl=swangle"
