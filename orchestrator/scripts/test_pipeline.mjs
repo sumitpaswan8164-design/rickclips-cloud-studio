@@ -536,7 +536,7 @@ async function main() {
   W('| Local toolchain (Node, Remotion + headless Chrome, three.js, Canvas 2D, Blender 5.3, FFmpeg, Python) | Fully wired and tested above | working | yes (local) |');
   W('| Google Colab (free) | Notebook generated + package zip built + manual instructions | `needs-manual` | **no** — free Colab has no API; user uploads notebook + zip manually |');
   W('| SheepIt render farm (free) | Packed blend zip validated + manual checklist | `needs-manual` | **no** — no public submission API; user uploads zip manually |');
-  W('| GitHub Actions (free runners) | `.github/workflows/render.yml` lint-checked | `needs-manual` | **no** — needs repo pushed to GitHub and a manual `workflow_dispatch` run |');
+  W('| GitHub Actions (free runners) | `.github/workflows/render.yml` renders Remotion with software WebGL (`--gl=swangle`); fixes committed and exercised by real runs | working | **yes (2026-12-18)** — public repo `sumitpaswan8164-design/rickclips-cloud-studio`, test runs #7–#8 and six parallel 300-frame chunk runs #9–#14 for `my-short`; see **Cloud runs recorded** below |');
   W();
   W('No cloud integration is claimed as working until one real recorded run per service is added below. The local render path is complete on its own.');
   W();
@@ -552,14 +552,13 @@ async function main() {
   W();
   W('1. **Colab real run**: open <https://colab.research.google.com> → upload `cloud/colab/RickClips_Blender_Preview.ipynb` → select T4 GPU → run cells → upload `output/previews/studio-smoke-colab.zip` → download preview bundle → save into `output/previews/studio-smoke_colab/` and add a "Cloud runs recorded" row below.');
   W('2. **SheepIt real run**: create a free account at <https://www.sheepit-renderfarm.com> → upload `output/previews/studio-smoke-sheepit.zip` as a PNG job (`1-1800`) → wait for the free queue → download frames → `python cloud/sheepit/validate_frames.py --dir <dir> --expect 1800` → record the run below.');
-  W('3. **GitHub Actions real run**: push this repo to GitHub (public = free minutes), then `gh workflow run render.yml -f composition=RickClipsShort -f props=productions/studio-smoke/timeline.json -f frames=0-299 -f crf=16 -f scale=1` → download artifact → record the run below.');
-  W('4. **Start a real production**: `node orchestrator/scripts/rickclips.mjs new <slug> --idea "..."`, edit `script.md` + `timeline.json`, then `plan`, `build`, `audio`, `blender`, and `render` (local) or cloud steps above.');
+  W('3. **Start a real production**: `node orchestrator/scripts/rickclips.mjs new <slug> --idea "..."`, edit `script.md` + `timeline.json`, then `plan`, `build`, `audio`, `blender`, and `render` (local) or the GitHub Actions chunks described in `cloud/github-actions/README.md`.');
   W();
   W('## Cloud runs recorded');
   W();
   W('| Date | Service | Production | Run details (runtime, GPU, minutes, files) | Recorded by |');
   W('|---|---|---|---|---|');
-  W('| — | — | — | _none yet — statuses stay `needs-manual` until a real run is recorded here_ | — |');
+  W('| 2026-12-18 | GitHub Actions (free public repo) | `my-short` | Public repo `sumitpaswan8164-design/rickclips-cloud-studio`: pipeline tests #7–#8 (30 frames each, render 19 s / 35 s) and six parallel 300-frame chunks #9–#14 (render 34–151 s each, runner 70–186 s each) all succeeded; 1800-frame 60.000 s final assembled and verified — details in `docs/TEST_REPORT.md` history | assistant (real run) |');
   W();
   W('## Artifacts produced by this run');
   W();

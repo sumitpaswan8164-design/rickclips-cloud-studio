@@ -108,6 +108,9 @@ invalid timeline.
 |---|---|
 | Workflow not listed | Push to the default branch; Actions only shows workflows on the default branch. |
 | `npm ci` fails | Commit `package-lock.json`; use Node 22 (workflow does). |
+| `ffmpeg: command not found` | `ubuntu-latest` does not preinstall FFmpeg; the workflow installs `ffmpeg`/`ffprobe` via `apt-get` before rendering. |
+| `npx remotion --version` prints help, or `npx render` is "not a valid npm command" | Remotion 4 has no `--version` subcommand and needs the `remotion` subcommand: read the version from `node_modules/remotion/package.json` and run `npx remotion render ...` (workflow fixed in `1bcdda0` / `5054d16`). |
+| Direct `ffmpeg -f concat -c copy` of chunk mp4s gives 60.025 s / 60.073 s or an A/V start offset | Each chunk's AAC priming/edit list shifts timestamps. Concat video-only stream-copied files, concat per-chunk PCM audio trimmed to 10.000 s, encode AAC once, and mux — see `cloud/github-actions/README.md`. |
 | Render times out | The job cap is 45 min. Render ranges (e.g. `0-299`) and stitch locally. |
 | `--gl=swangle` crash | Lower `--concurrency` to 1 and `--scale` to 0.5; retry. Standard runners have no GPU. |
 | Artifact expired | Artifacts last 14 days; re-run or download sooner. |
