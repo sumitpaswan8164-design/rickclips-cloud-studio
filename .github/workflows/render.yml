@@ -58,7 +58,7 @@ jobs:
       - name: Verify tools
         run: |
           node --version
-          npx remotion --version
+          node -e "const fs=require('fs'); console.log('remotion', JSON.parse(fs.readFileSync('node_modules/remotion/package.json','utf8')).version)"
           ffmpeg -version | head -n 1
 
       - name: Prepare audio assets (free FFmpeg synth if missing)
