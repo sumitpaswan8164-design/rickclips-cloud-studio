@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RickClips Canvas 2D preview</title>
+  <style>
+    body { margin: 0; background: #17141c; color: #eee; font-family: system-ui, sans-serif; }
+    header { padding: 16px 22px; }
+    h1 { font-size: 18px; margin: 0 0 4px; }
+    p { margin: 0; opacity: .7; font-size: 13px; }
+    .stage { position: relative; width: 960px; height: 540px; margin: 16px 22px; border-radius: 8px; overflow: hidden; }
+    .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .cards { display: flex; gap: 14px; flex-wrap: wrap; padding: 0 22px 40px; }
+    .card { background: #f3ead9; border-radius: 10px; padding: 6px; }
+    .card canvas { display: block; width: 180px; height: 270px; }
+    .label { font-size: 11px; text-align: center; padding-top: 4px; color: #333; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Canvas 2D preview — backdrop + character cards + grain</h1>
+    <p>Served by <code>node orchestrator/scripts/serve.mjs</code> → http://localhost:8787/canvas2d/preview.html</p>
+  </header>
+  <div class="stage" id="stage"></div>
+  <div class="cards" id="cards"></div>
+
+  <script type="module">
+    import {drawBackdrop} from './illustrations/backdrop_card.js';
+    import {drawCharacterCard} from './illustrations/character_card.js';
+    import {drawPaperGrain, drawVignette, drawInkBorder} from './effects/paper_grain.js';
+
+    const stage = document.getElementById('stage');
+    const W = 1920, H = 1080;
+
+    const bg = document.createElement('canvas');
+    bg.width = W; bg.height = H;
+    drawBackdrop(bg.getContext('2d'), {palette: 'day', seed: 7}, W, H);
+    stage.appendChild(bg);
+
+    const chars = [
+      {seed: 3, mood: 'smile', hat: 'cap', prop: 'shovel', palette: {shirt: '#c8503c', hat: '#2f5d50'}},
+      {seed: 11, mood: 'shout', hat: 'beanie', prop: 'flag', flip: true, palette: {shirt: '#3f6f9c', hat: '#9c3f4a', accent: '#e0b14e'}},
+      {seed: 23, mood: 'flat', hat: 'none', prop: 'none', palette: {shirt: '#5a7a3c', hat: '#4a4a4a'}},
+    ];
+    chars.forEach((c, i) => {
+      const cv = document.createElement('canvas');
+      cv.width = 600; cv.height = 900;
+      drawCharacterCard(cv.getContext('2d'), c, 600, 900);
+      cv.style.position = 'absolute';
+      cv.style.width = '300px';
+      cv.style.height = '450px';
+      cv.style.left = (i === 1 ? 610 : 60 + i * 780) + 'px';
+      cv.style.top = '420px';
+      stage.appendChild(cv);
+    });
+
+    const fx = document.createElement('canvas');
+    fx.width = W; fx.height = H;
+    const fctx = fx.getContext('2d');
+    drawPaperGrain(fctx, W, H, 7, 0.5);
+    drawVignette(fctx, W, H, 0.25);
+    drawInkBorder(fctx, W, H, 26, 7);
+    stage.appendChild(fx);
+
+    const cards = document.getElementById('cards');
+    for (let i = 0; i < 8; i++) {
+      const wrap = document.createElement('div');
+      wrap.className = 'card';
+      const cv = document.createElement('canvas');
+      cv.width = 600; cv.height = 900;
+      const spec = {
+        seed: 100 + i * 17,
+        mood: ['smile', 'flat', 'shout', 'wink'][i % 4],
+        hat: ['cap', 'beanie', 'none'][i % 3],
+        prop: ['none', 'shovel', 'flag'][i % 3],
+        flip: i % 2 === 1,
+        palette: {
+          shirt: ['#c8503c', '#3f6f9c', '#5a7a3c', '#8a5a9c'][i % 4],
+          hat: ['#2f5d50', '#9c3f4a', '#4a4a4a', '#b58a3a'][i % 4],
+        },
+      };
+      drawCharacterCard(cv.getContext('2d'), spec, 600, 900);
+      wrap.appendChild(cv);
+      const lab = document.createElement('div');
+      lab.className = 'label';
+      lab.textContent = `seed ${spec.seed} · ${spec.mood} · ${spec.hat}`;
+      wrap.appendChild(lab);
+      cards.appendChild(wrap);
+    }
+  </script>
+</body>
+</html>

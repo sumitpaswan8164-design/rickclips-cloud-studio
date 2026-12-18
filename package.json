@@ -1,0 +1,23 @@
+{
+  "name": "rickclips-cloud-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free code-first Rick's Clips-style animation studio: Blender + three.js + Canvas 2D + Remotion.",
+  "scripts": {
+    "studio": "node orchestrator/scripts/rickclips.mjs",
+    "doctor": "node orchestrator/scripts/rickclips.mjs doctor",
+    "test:pipeline": "node orchestrator/scripts/test_pipeline.mjs",
+    "serve": "node orchestrator/scripts/serve.mjs",
+    "remotion:studio": "remotion studio remotion/index.jsx",
+    "render:testcard": "remotion render remotion/index.jsx TestCard output/previews/testcard.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1 --gl=angle --log=error"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.187.0"
+  }
+}

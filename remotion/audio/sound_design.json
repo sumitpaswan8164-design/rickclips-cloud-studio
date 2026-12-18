@@ -1,0 +1,14 @@
+{
+  "music": {
+    "bpm": 84,
+    "key": "D minor pentatonic",
+    "pad": {"wave": "sine", "root": 146.83, "fifth": 220.0, "octave": 293.66, "tremoloHz": 0.18},
+    "durationSec": 64
+  },
+  "sfx": {
+    "hit": {"durationMs": 260, "freq": 180},
+    "pop": {"durationMs": 140, "freq": 520},
+    "thud": {"durationMs": 380, "freq": 70}
+  },
+  "levels": {"musicLufs": -31, "sfxLufs": -38, "impactLufs": -32, "voLufs": -14}
+}

@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "createdAt": "2026-12-18T00:00:00.000Z",
+  "updatedAt": "2026-12-18T12:10:38.080Z",
+  "productions": {
+    "studio-smoke": {
+      "slug": "studio-smoke",
+      "createdAt": "2026-12-18T11:57:22.460Z",
+      "phase": "smoke-tested",
+      "smokeTest": {
+        "at": "2026-12-18T12:10:38.074Z",
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0,
+        "results": [
+          {
+            "id": "doctor",
+            "status": "PASS",
+            "detail": "node, npm, ffmpeg, ffprobe, python, blender, gh (optional), npm install, memory, disk",
+            "seconds": 9.6
+          },
+          {
+            "id": "notebook",
+            "status": "PASS",
+            "detail": "8 cells (6 code), reproducible, JSON valid",
+            "seconds": 0.9
+          },
+          {
+            "id": "workflow",
+            "status": "PASS",
+            "detail": "workflow_dispatch inputs: composition, props, frames, crf, scale; 7 steps; timeout 45 min",
+            "seconds": 0.9
+          },
+          {
+            "id": "js-syntax",
+            "status": "PASS",
+            "detail": "10 modules OK",
+            "seconds": 5.2
+          },
+          {
+            "id": "cli-new-plan-build",
+            "status": "PASS",
+            "detail": "6 scenes / 6 captions / 1800 frames; state phase=built; cast=2",
+            "seconds": 2.5
+          },
+          {
+            "id": "audio",
+            "status": "PASS",
+            "detail": "bed 64.0s 48kHz stereo, mean_volume -27.1 dB; 4 files written",
+            "seconds": 11.2
+          },
+          {
+            "id": "blender-build",
+            "status": "PASS",
+            "detail": "79 objects, 35 materials, engine BLENDER_WORKBENCH, 1-1800 @ 30 fps, preview 572 KB",
+            "seconds": 125.9
+          },
+          {
+            "id": "frame-validate",
+            "status": "PASS",
+            "detail": "4 frames 480x270 rendered; good set PASS; missing/corrupt/blank sets rejected (exit 2)",
+            "seconds": 73.6
+          },
+          {
+            "id": "colab-prep",
+            "status": "PASS",
+            "detail": "zip 9 entries / 851 KB; status=needs-manual",
+            "seconds": 6.3
+          },
+          {
+            "id": "sheepit-prep",
+            "status": "PASS",
+            "detail": "zip 269 KB; job frames=1-1800 PNG CYCLES 64spp; packed=true; status=needs-manual",
+            "seconds": 133.7
+          },
+          {
+            "id": "serve",
+            "status": "PASS",
+            "detail": "canvas preview, threejs preview + module served; unknown path 404",
+            "seconds": 1.7
+          },
+          {
+            "id": "remotion-testcard",
+            "status": "PASS",
+            "detail": "90 frames, 0.17 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/testcard_frame40.png",
+            "seconds": 116.1
+          },
+          {
+            "id": "remotion-threetest",
+            "status": "PASS",
+            "detail": "30 frames, 0.14 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/threetest_frame15.png",
+            "seconds": 116.9
+          },
+          {
+            "id": "production-range-render",
+            "status": "PASS",
+            "detail": "10 frames 1920x1080 h264/yuv420p 0.19 MB, audio=yes, 5 non-blank; still → output/previews/smoke_frame5.png",
+            "seconds": 185.8
+          },
+          {
+            "id": "verify-negative",
+            "status": "PASS",
+            "detail": "verify CLI FAIL as expected: frames=10, expected 1800 · frames=10 expected=1800",
+            "seconds": 20.8
+          },
+          {
+            "id": "status",
+            "status": "PASS",
+            "detail": "phase=verify-failed (after the intentional verify-negative test; reset to smoke-tested at report end); cloud.colab=needs-manual; cloud.sheepit=needs-manual; state file ok",
+            "seconds": 1.7
+          }
+        ]
+      },
+      "updatedAt": "2026-12-18T12:10:38.079Z",
+      "title": "Studio smoke test: a tiny town with a big problem",
+      "idea": "Studio smoke test: a tiny town with a big problem",
+      "dir": "productions/studio-smoke",
+      "totalFrames": 1800,
+      "planErrors": [],
+      "scenes": [
+        {
+          "id": "s1",
+          "kind": "canvas",
+          "from": 0,
+          "to": 300,
+          "palette": "day"
+        },
+        {
+          "id": "s2",
+          "kind": "3d",
+          "from": 300,
+          "to": 600,
+          "palette": "day"
+        },
+        {
+          "id": "s3",
+          "kind": "canvas",
+          "from": 600,
+          "to": 900,
+          "palette": "dusk"
+        },
+        {
+          "id": "s4",
+          "kind": "3d",
+          "from": 900,
+          "to": 1200,
+          "palette": "dusk"
+        },
+        {
+          "id": "s5",
+          "kind": "canvas",
+          "from": 1200,
+          "to": 1500,
+          "palette": "night"
+        },
+        {
+          "id": "s6",
+          "kind": "3d",
+          "from": 1500,
+          "to": 1800,
+          "palette": "night"
+        }
+      ],
+      "assets": {
+        "characters": 2,
+        "captions": 6
+      },
+      "audio": {
+        "dir": "public/audio/studio-smoke",
+        "music": "audio/studio-smoke/bed.wav",
+        "seconds": 64
+      },
+      "blender": {
+        "blend": "productions/studio-smoke/blender/studio-smoke.blend",
+        "preview": "productions/studio-smoke/blender/previews/studio-smoke_preview.png",
+        "engine": "workbench",
+        "objects": 79,
+        "frames": [
+          1,
+          1800
+        ],
+        "missingImages": 0,
+        "renderer": "BLENDER_WORKBENCH"
+      },
+      "cloud": {
+        "colab": {
+          "status": "needs-manual",
+          "zip": "output/previews/studio-smoke-colab.zip",
+          "notebook": "cloud/colab/RickClips_Blender_Preview.ipynb",
+          "cells": 8
+        },
+        "sheepit": {
+          "status": "needs-manual",
+          "zip": "output/previews/studio-smoke-sheepit.zip",
+          "frames": "1-1800",
+          "summary": {
+            "zip": "C:\\Users\\hp\\Desktop\\RickClips-Cloud-Studio\\output\\previews\\studio-smoke-sheepit.zip",
+            "name": "studio-smoke",
+            "frames": "1-1800",
+            "frameCount": 1800,
+            "bytes": 274994,
+            "entries": 3,
+            "blend": "studio-smoke_sheepit.blend",
+            "packed": true,
+            "missing_images": [],
+            "external_paths": [],
+            "objects": 79,
+            "engine": "CYCLES",
+            "fps": 30,
+            "resolution": [
+              1920,
+              1080
+            ],
+            "source_missing_images": []
+          }
+        }
+      },
+      "verify": {
+        "ok": false,
+        "video": "output/final/studio-smoke_0-9.mp4",
+        "frames": 10,
+        "duration": 0.341,
+        "sizeMB": 0.19,
+        "hasAudio": true,
+        "warnings": [
+          "frames=10, expected 1800"
+        ],
+        "sampled": 10,
+        "problems": [
+          "frames=10 expected=1800"
+        ]
+      }
+    }
+  }
+}

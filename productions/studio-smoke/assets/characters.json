@@ -1,0 +1,19 @@
+[
+  {
+    "seed": 3,
+    "mood": "smile",
+    "hat": "cap",
+    "prop": "shovel",
+    "x": 0.08,
+    "h": 0.62
+  },
+  {
+    "seed": 11,
+    "mood": "shout",
+    "hat": "beanie",
+    "prop": "flag",
+    "flip": true,
+    "x": 0.62,
+    "h": 0.62
+  }
+]

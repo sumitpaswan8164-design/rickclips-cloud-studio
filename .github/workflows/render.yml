@@ -1,0 +1,105 @@
+name: render
+
+# Free GitHub Actions final render.
+# - Public repo: standard runners are free (fair-use; no cap on standard minutes).
+# - Private repo: 2,000 free standard minutes/month (Linux 1x), then paid unless
+#   you stay under the limit. No larger/paid runners are used here.
+# Trigger manually from the Actions tab or: gh workflow run render.yml ...
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Remotion composition id"
+        required: true
+        default: "RickClipsShort"
+      props:
+        description: "Path to timeline.json (repo-relative)"
+        required: true
+        default: "productions/demo/timeline.json"
+      frames:
+        description: "Frame range a-b (leave empty for all 1800 frames)"
+        required: false
+        default: "0-299"
+      crf:
+        description: "H.264 CRF"
+        required: true
+        default: "16"
+      scale:
+        description: "Render scale (1 = full 1920x1080, 0.5 = 960x540 preview)"
+        required: true
+        default: "1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ github.ref }}-${{ inputs.composition }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Remotion render (${{ inputs.composition }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Verify tools
+        run: |
+          node --version
+          npx remotion --version
+          ffmpeg -version | head -n 1
+
+      - name: Render with Remotion (SWANGLE software GL)
+        env:
+          INPUT_COMPOSITION: ${{ inputs.composition }}
+          INPUT_PROPS: ${{ inputs.props }}
+          INPUT_FRAMES: ${{ inputs.frames }}
+          INPUT_CRF: ${{ inputs.crf }}
+          INPUT_SCALE: ${{ inputs.scale }}
+        run: |
+          set -euo pipefail
+          OUT="output/final/${INPUT_COMPOSITION}_gha_${GITHUB_RUN_NUMBER}.mp4"
+          mkdir -p output/final
+          ARGS=(
+            "render" "remotion/index.jsx" "$INPUT_COMPOSITION" "$OUT"
+            "--codec=h264" "--crf=${INPUT_CRF}" "--pixel-format=yuv420p"
+            "--concurrency=2" "--gl=swangle" "--jpeg-quality=90"
+            "--log=error" "--timeout=240000" "--overwrite"
+            "--props=${INPUT_PROPS}" "--scale=${INPUT_SCALE}"
+          )
+          if [ -n "${INPUT_FRAMES}" ]; then
+            ARGS+=("--frames=${INPUT_FRAMES}")
+          fi
+          npx "${ARGS[@]}"
+          ffprobe -v error -count_frames -select_streams v:0 \
+            -show_entries stream=codec_name,width,height,pix_fmt,nb_read_frames,r_frame_rate \
+            -of default=nw=1 "$OUT"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+
+      - name: Upload rendered video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.composition }}-${{ github.run_number }}
+          path: ${{ env.OUT }}
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Stitch full film from 6 x 300-frame artifacts (manual)
+        if: ${{ inputs.frames == '' }}
+        run: |
+          echo "Full render requested. For the 60 s film use the local orchestrator"
+          echo "(node orchestrator/scripts/rickclips.mjs render <slug>) which renders"
+          echo "300-frame chunks with resume, or run this workflow per chunk and stitch"
+          echo "with ffmpeg concat. A single 1800-frame job can exceed the 45 min limit."

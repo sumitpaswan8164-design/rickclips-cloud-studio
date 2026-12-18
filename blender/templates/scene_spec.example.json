@@ -1,0 +1,28 @@
+{
+  "name": "rickclips-town",
+  "seed": 7,
+  "palette": "day",
+  "width": 1920,
+  "height": 1080,
+  "ground": {"color": [0.47, 0.39, 0.23]},
+  "road": {"width": 7, "length": 170, "color": [0.34, 0.29, 0.25]},
+  "buildings": [
+    {"x": -14, "z": -16, "w": 7, "d": 8, "h": 5.5, "color": [0.78, 0.55, 0.36], "roof": "gable", "roof_color": [0.42, 0.18, 0.15]},
+    {"x": 13, "z": -22, "w": 6, "d": 7, "h": 4.5, "color": [0.62, 0.66, 0.55], "roof": "flat", "roof_color": [0.3, 0.3, 0.28]},
+    {"x": -20, "z": -34, "w": 8, "d": 9, "h": 6.5, "color": [0.72, 0.46, 0.3], "roof": "gable", "roof_color": [0.36, 0.17, 0.14]},
+    {"x": 19, "z": -42, "w": 7, "d": 8, "h": 5, "color": [0.5, 0.56, 0.68], "roof": "gable", "roof_color": [0.25, 0.22, 0.28]}
+  ],
+  "trees": [
+    {"x": 9, "z": -7, "h": 7.5, "r": 2.0},
+    {"x": -10, "z": -2, "h": 6.5, "r": 1.7},
+    {"x": -24, "z": -10, "h": 8, "r": 2.3},
+    {"x": 23, "z": -14, "h": 7, "r": 2.0},
+    {"x": 5, "z": -30, "h": 6, "r": 1.6}
+  ],
+  "fence": {"from": [-24, 7], "to": [24, 7], "count": 22},
+  "hills": {"count": 8, "radius": 55, "distance": 150},
+  "clouds": {"count": 7},
+  "camera": {"pos": [16, 7.5, 27], "look": [0, 2.6, -14], "fov": 42},
+  "sun": {"angle_deg": 2.5, "azimuth_deg": -35, "elevation_deg": 38, "energy": 4.0},
+  "frame": {"start": 1, "end": 1800, "fps": 30}
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RickClips three.js preview</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0f0d14; overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    #hud { position: fixed; left: 14px; top: 12px; color: #fff; font: 13px system-ui, sans-serif;
+      background: rgba(0,0,0,.45); padding: 8px 12px; border-radius: 8px; }
+    #hud b { color: #ffd27a; }
+    button { margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <b>three.js template scene</b> — palette:
+    <select id="pal">
+      <option value="day">day</option>
+      <option value="dusk">dusk</option>
+      <option value="night">night</option>
+    </select>
+    camera:
+    <select id="cam">
+      <option value="push">push</option>
+      <option value="pull">pull</option>
+      <option value="orbit">orbit</option>
+      <option value="pan">pan</option>
+      <option value="hold">hold</option>
+    </select>
+    <span id="t"></span>
+  </div>
+  <script type="importmap">
+    { "imports": { "three": "../node_modules/three/build/three.module.js" } }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import {createTownScene} from './scenes/template_scene.js';
+
+    const canvas = document.createElement('canvas');
+    document.body.appendChild(canvas);
+    const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+    renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+    renderer.setSize(window.innerWidth, window.innerHeight, false);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.1;
+
+    let rig = null;
+    let start = performance.now();
+
+    function build() {
+      if (rig) rig.dispose();
+      const pal = document.getElementById('pal').value;
+      const cam = document.getElementById('cam').value;
+      rig = createTownScene(THREE, {
+        palette: pal, camera: cam, seed: 7,
+        width: window.innerWidth, height: window.innerHeight,
+      });
+      rig.camera.aspect = window.innerWidth / window.innerHeight;
+      rig.camera.updateProjectionMatrix();
+      start = performance.now();
+    }
+
+    function loop(now) {
+      const t = ((now - start) / 1000) % 9;
+      rig.update(t, Math.floor(t * 30));
+      renderer.render(rig.scene, rig.camera);
+      document.getElementById('t').textContent = `t=${t.toFixed(2)}s`;
+      requestAnimationFrame(loop);
+    }
+
+    document.getElementById('pal').addEventListener('change', build);
+    document.getElementById('cam').addEventListener('change', build);
+    window.addEventListener('resize', () => {
+      renderer.setSize(window.innerWidth, window.innerHeight, false);
+      rig.camera.aspect = window.innerWidth / window.innerHeight;
+      rig.camera.updateProjectionMatrix();
+    });
+    build();
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

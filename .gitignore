@@ -1,0 +1,28 @@
+node_modules/
+.cache/
+.DS_Store
+out/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Heavy generated outputs (keep the folders + manifests)
+output/previews/*
+!output/previews/.gitkeep
+output/blender-frames/*
+!output/blender-frames/.gitkeep
+output/final/*
+!output/final/.gitkeep
+
+# Generated audio (recreate with: rickclips.mjs audio <slug>)
+public/audio/
+
+productions/*/renders/
+productions/*/blender/*.blend
+productions/*/blender/*.blend1
+productions/*/blender/previews/*.png
+productions/*/cloud/*.zip
+
+*.part.mp4
+*.log

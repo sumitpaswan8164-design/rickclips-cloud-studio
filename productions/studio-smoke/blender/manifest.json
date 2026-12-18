@@ -1,0 +1,24 @@
+{
+  "file": "C:\\Users\\hp\\Desktop\\RickClips-Cloud-Studio\\productions\\studio-smoke\\blender\\studio-smoke.blend",
+  "blender": "5.3.1",
+  "scene": "Scene",
+  "frames": [
+    1,
+    1800
+  ],
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "engine": "BLENDER_WORKBENCH",
+  "camera": "Camera",
+  "objects": 79,
+  "meshes": 76,
+  "materials": 35,
+  "lights": 2,
+  "cameras": 1,
+  "images": [],
+  "external_paths": [],
+  "missing_images": []
+}

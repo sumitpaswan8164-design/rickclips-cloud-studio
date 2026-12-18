@@ -1,0 +1,60 @@
+{
+  "slug": "studio-smoke",
+  "idea": "Studio smoke test: a tiny town with a big problem",
+  "beats": [
+    {
+      "id": "s1",
+      "scene": "s1",
+      "kind": "canvas",
+      "palette": "day",
+      "title": "Hook",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    },
+    {
+      "id": "s2",
+      "scene": "s2",
+      "kind": "3d",
+      "palette": "day",
+      "title": "The setup",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    },
+    {
+      "id": "s3",
+      "scene": "s3",
+      "kind": "canvas",
+      "palette": "dusk",
+      "title": "Escalation",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    },
+    {
+      "id": "s4",
+      "scene": "s4",
+      "kind": "3d",
+      "palette": "dusk",
+      "title": "The turn",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    },
+    {
+      "id": "s5",
+      "scene": "s5",
+      "kind": "canvas",
+      "palette": "night",
+      "title": "The twist",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    },
+    {
+      "id": "s6",
+      "scene": "s6",
+      "kind": "3d",
+      "palette": "night",
+      "title": "Payoff",
+      "action": "TODO: describe the visible action, camera move and gag timing",
+      "frames": "300"
+    }
+  ]
+}

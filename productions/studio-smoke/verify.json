@@ -1,0 +1,105 @@
+{
+  "slug": "studio-smoke",
+  "video": "output/final/studio-smoke_0-9.mp4",
+  "verifiedAt": "2026-12-18 12:10:36",
+  "ok": false,
+  "probe": {
+    "ok": true,
+    "frames": 10,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "pixFmt": "yuv420p",
+    "codec": "h264",
+    "duration": 0.341,
+    "sizeMB": 0.19,
+    "hasAudio": true
+  },
+  "qualityWarnings": [
+    "frames=10, expected 1800"
+  ],
+  "frameCheck": {
+    "ok": false,
+    "video": "C:\\Users\\hp\\Desktop\\RickClips-Cloud-Studio\\output\\final\\studio-smoke_0-9.mp4",
+    "info": {
+      "ok": true,
+      "frames": 10,
+      "nb_frames_declared": "10",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "r_frame_rate": "30/1",
+      "duration": 0.341,
+      "size_mb": 0.19,
+      "has_audio": true,
+      "audio_codec": "aac"
+    },
+    "samples": [
+      {
+        "frame": 0,
+        "mean": 141.46,
+        "std": 55.07,
+        "blank": false
+      },
+      {
+        "frame": 1,
+        "mean": 141.48,
+        "std": 55.06,
+        "blank": false
+      },
+      {
+        "frame": 2,
+        "mean": 141.47,
+        "std": 55.06,
+        "blank": false
+      },
+      {
+        "frame": 3,
+        "mean": 141.47,
+        "std": 55.06,
+        "blank": false
+      },
+      {
+        "frame": 4,
+        "mean": 141.46,
+        "std": 55.07,
+        "blank": false
+      },
+      {
+        "frame": 5,
+        "mean": 141.48,
+        "std": 55.05,
+        "blank": false
+      },
+      {
+        "frame": 6,
+        "mean": 141.46,
+        "std": 55.06,
+        "blank": false
+      },
+      {
+        "frame": 7,
+        "mean": 141.47,
+        "std": 55.05,
+        "blank": false
+      },
+      {
+        "frame": 8,
+        "mean": 141.44,
+        "std": 55.07,
+        "blank": false
+      },
+      {
+        "frame": 9,
+        "mean": 141.44,
+        "std": 55.07,
+        "blank": false
+      }
+    ],
+    "frame_analysis_available": true,
+    "problems": [
+      "frames=10 expected=1800"
+    ]
+  }
+}
