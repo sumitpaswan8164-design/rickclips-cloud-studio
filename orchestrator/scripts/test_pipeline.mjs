@@ -536,7 +536,7 @@ async function main() {
   W('| Local toolchain (Node, Remotion + headless Chrome, three.js, Canvas 2D, Blender 5.3, FFmpeg, Python) | Fully wired and tested above | working | yes (local) |');
   W('| Google Colab (free) | Notebook generated + package zip built + manual instructions | `needs-manual` | **no** — free Colab has no API; user uploads notebook + zip manually |');
   W('| SheepIt render farm (free) | Packed blend zip validated + manual checklist | `needs-manual` | **no** — no public submission API; user uploads zip manually |');
-  W('| GitHub Actions (free runners) | `.github/workflows/render.yml` renders Remotion with software WebGL (`--gl=swangle`); fixes committed and exercised by real runs | working | **yes (2026-12-18)** — public repo `sumitpaswan8164-design/rickclips-cloud-studio`, test runs #7–#8 and six parallel 300-frame chunk runs #9–#14 for `my-short`; see **Cloud runs recorded** below |');
+  W('| GitHub Actions (free runners) | `.github/workflows/render.yml` renders Remotion with software WebGL (`--gl=swangle`); fixes committed and exercised by real runs | working | **yes (2026-12-18)** — public repo `sumitpaswan8164-design/rickclips-cloud-studio`, test runs #7–#8 and 300-frame chunk runs #9–#16 for `my-short` (two chunks re-rendered after a caption trim); see **Cloud runs recorded** below |');
   W();
   W('No cloud integration is claimed as working until one real recorded run per service is added below. The local render path is complete on its own.');
   W();
@@ -558,7 +558,7 @@ async function main() {
   W();
   W('| Date | Service | Production | Run details (runtime, GPU, minutes, files) | Recorded by |');
   W('|---|---|---|---|---|');
-  W('| 2026-12-18 | GitHub Actions (free public repo) | `my-short` | Public repo `sumitpaswan8164-design/rickclips-cloud-studio`: pipeline tests #7–#8 (30 frames each, render 19 s / 35 s) and six parallel 300-frame chunks #9–#14 (render 34–151 s each, runner 70–186 s each) all succeeded; 1800-frame 60.000 s final assembled and verified — details in `docs/TEST_REPORT.md` history | assistant (real run) |');
+  W('| 2026-12-18 | GitHub Actions (free public repo) | `my-short` | Public repo `sumitpaswan8164-design/rickclips-cloud-studio`: pipeline tests #7–#8 (30 frames each, render 19 s / 35 s) and 300-frame chunk runs #9–#16 (render 34–153 s each) all succeeded; six chunks assembled into the 1800-frame 60.000 s final with 12 captions (max 50 chars), verified — details in `docs/TEST_REPORT.md` history | assistant (real run) |');
   W();
   W('## Artifacts produced by this run');
   W();

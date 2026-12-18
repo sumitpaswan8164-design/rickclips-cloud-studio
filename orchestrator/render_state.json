@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "createdAt": "2026-12-18T00:00:00.000Z",
-  "updatedAt": "2026-12-18T13:26:44.301Z",
+  "updatedAt": "2026-12-18T14:25:27.619Z",
   "productions": {
     "studio-smoke": {
       "slug": "studio-smoke",
@@ -236,9 +236,9 @@
       "createdAt": "2026-12-18T13:06:22.709Z",
       "title": "What If Goku Was in Avengers: Doomsday?",
       "idea": "What if Goku from Dragon Ball was in Avengers: Doomsday",
-      "phase": "blender-ready",
+      "phase": "verified",
       "dir": "productions/my-short",
-      "updatedAt": "2026-12-18T13:26:44.298Z",
+      "updatedAt": "2026-12-18T14:25:27.614Z",
       "totalFrames": 1800,
       "planErrors": [],
       "scenes": [
@@ -305,6 +305,53 @@
         ],
         "missingImages": 0,
         "renderer": "BLENDER_WORKBENCH"
+      },
+      "verify": {
+        "ok": true,
+        "video": "output/final/my-short_gha_full.mp4",
+        "frames": 1800,
+        "duration": 60,
+        "sizeMB": 20.55,
+        "hasAudio": true,
+        "warnings": [],
+        "sampled": 18,
+        "problems": []
+      },
+      "cloud": {
+        "githubActions": {
+          "status": "working",
+          "service": "GitHub Actions (free public repo standard runners)",
+          "repo": "https://github.com/sumitpaswan8164-design/rickclips-cloud-studio",
+          "workflow": ".github/workflows/render.yml",
+          "recordedAt": "2026-12-18",
+          "runIds": [
+            50306734782,
+            50306745830,
+            50307261186,
+            50307278289,
+            50307294266,
+            50307309053,
+            50307324980,
+            50307339249,
+            50312770826,
+            50312790331
+          ],
+          "testRunIds": [
+            50306734782,
+            50306745830
+          ],
+          "finalChunkRunIds": {
+            "0-299": 50307261186,
+            "300-599": 50307278289,
+            "600-899": 50307294266,
+            "900-1199": 50312770826,
+            "1200-1499": 50307324980,
+            "1500-1799": 50312790331
+          },
+          "finalPath": "output/final/my-short_gha_full.mp4",
+          "finalSha256": "A651360E9A43A95AFAE121D50F8DF5D14B21C7A24B23C44991A13D0045B80766",
+          "notes": "All 10 recorded runs succeeded after workflow fixes; see docs/TEST_REPORT.md"
+        }
       }
     }
   }

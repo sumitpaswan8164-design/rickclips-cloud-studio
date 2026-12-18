@@ -93,8 +93,10 @@ python orchestrator/scripts/verify_video.py --video output/final/short_gha.mp4 -
 - Workflow YAML: present, lint-checked locally, and exercised on real runs.
 - Real cloud run: **recorded 2026-12-18** — `my-short` rendered on free public
   standard runners (`sumitpaswan8164-design/rickclips-cloud-studio`): two
-  30-frame pipeline tests (runs #7–#8) and six 300-frame chunks in parallel
-  (runs #9–#14, render steps 34–151 s each). See `docs/TEST_REPORT.md`.
+  30-frame pipeline tests (runs #7–#8), six 300-frame chunks in parallel
+  (runs #9–#14, render steps 34–151 s each), then scenes 4 and 6 re-rendered
+  after a caption-length trim (runs #15–#16, 119 s / 153 s) and re-assembled
+  into the verified 60.000 s final. See `docs/TEST_REPORT.md`.
   First six attempts (#1–#6) failed on workflow fixes now committed: FFmpeg is
   not preinstalled on `ubuntu-latest`, `npx remotion --version` is not a valid
   version check, and `npx render` was missing the `remotion` subcommand.

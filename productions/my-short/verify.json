@@ -1,0 +1,149 @@
+{
+  "slug": "my-short",
+  "video": "output/final/my-short_gha_full.mp4",
+  "verifiedAt": "2026-12-18 14:24:58",
+  "ok": true,
+  "probe": {
+    "ok": true,
+    "frames": 1800,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "pixFmt": "yuv420p",
+    "codec": "h264",
+    "duration": 60,
+    "sizeMB": 20.55,
+    "hasAudio": true
+  },
+  "qualityWarnings": [],
+  "frameCheck": {
+    "ok": true,
+    "video": "C:\\Users\\hp\\Desktop\\RickClips-Cloud-Studio\\output\\final\\my-short_gha_full.mp4",
+    "info": {
+      "ok": true,
+      "frames": 1800,
+      "nb_frames_declared": "1800",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "r_frame_rate": "30/1",
+      "duration": 60,
+      "size_mb": 20.55,
+      "has_audio": true,
+      "audio_codec": "aac"
+    },
+    "samples": [
+      {
+        "frame": 0,
+        "mean": 141.2,
+        "std": 56.58,
+        "blank": false
+      },
+      {
+        "frame": 106,
+        "mean": 141.53,
+        "std": 57.27,
+        "blank": false
+      },
+      {
+        "frame": 212,
+        "mean": 141.47,
+        "std": 57.37,
+        "blank": false
+      },
+      {
+        "frame": 317,
+        "mean": 138.58,
+        "std": 53.01,
+        "blank": false
+      },
+      {
+        "frame": 423,
+        "mean": 130.36,
+        "std": 57.82,
+        "blank": false
+      },
+      {
+        "frame": 529,
+        "mean": 130.36,
+        "std": 57.81,
+        "blank": false
+      },
+      {
+        "frame": 635,
+        "mean": 97.8,
+        "std": 46.96,
+        "blank": false
+      },
+      {
+        "frame": 741,
+        "mean": 96.94,
+        "std": 45.87,
+        "blank": false
+      },
+      {
+        "frame": 847,
+        "mean": 97.96,
+        "std": 47.05,
+        "blank": false
+      },
+      {
+        "frame": 952,
+        "mean": 101.28,
+        "std": 57.1,
+        "blank": false
+      },
+      {
+        "frame": 1058,
+        "mean": 99.85,
+        "std": 56.21,
+        "blank": false
+      },
+      {
+        "frame": 1164,
+        "mean": 101.33,
+        "std": 57.44,
+        "blank": false
+      },
+      {
+        "frame": 1270,
+        "mean": 58.17,
+        "std": 49.65,
+        "blank": false
+      },
+      {
+        "frame": 1376,
+        "mean": 58.07,
+        "std": 49.58,
+        "blank": false
+      },
+      {
+        "frame": 1482,
+        "mean": 58.07,
+        "std": 49.58,
+        "blank": false
+      },
+      {
+        "frame": 1587,
+        "mean": 46.89,
+        "std": 44.62,
+        "blank": false
+      },
+      {
+        "frame": 1693,
+        "mean": 47.3,
+        "std": 44.72,
+        "blank": false
+      },
+      {
+        "frame": 1799,
+        "mean": 44.76,
+        "std": 41.74,
+        "blank": false
+      }
+    ],
+    "frame_analysis_available": true,
+    "problems": []
+  }
+}
