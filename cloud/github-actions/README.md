@@ -22,8 +22,15 @@ on GitHub's free standard Linux runners using **software WebGL**
 ## How to run
 
 Prerequisites: the studio repo (including `package-lock.json`, `remotion/`,
-`canvas2d/`, `threejs/` and the production's `timeline.json` + any
-`public/audio/` files) is pushed to GitHub.
+`canvas2d/`, `threejs/` and the production's `timeline.json`) is pushed to
+GitHub.
+
+Audio: `public/audio/` is git-ignored locally (it is regenerated free with
+FFmpeg). Before rendering, the workflow checks the timeline's `audio.music`
+entry; if the file is missing from the checkout and `productions/<slug>/`
+exists, it runs `rickclips.mjs audio <slug>` on the runner to recreate the
+generated bed + SFX. If you use your own CC0 track instead, commit it under
+`public/audio/<slug>/` (or adapt the step) so the runner can serve it.
 
 ```powershell
 # Requires an authenticated GitHub CLI (free account):

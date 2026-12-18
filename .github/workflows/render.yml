@@ -61,6 +61,29 @@ jobs:
           npx remotion --version
           ffmpeg -version | head -n 1
 
+      - name: Prepare audio assets (free FFmpeg synth if missing)
+        env:
+          INPUT_PROPS: ${{ inputs.props }}
+        run: |
+          set -euo pipefail
+          if [ ! -f "$INPUT_PROPS" ]; then
+            echo "Timeline props file not found: $INPUT_PROPS"
+            exit 1
+          fi
+          SLUG="$(basename "$(dirname "$INPUT_PROPS")")"
+          MUSIC="$(node -e "const tl=JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')); process.stdout.write((tl.audio && tl.audio.music) || '')" "$INPUT_PROPS")"
+          if [ -z "$MUSIC" ]; then
+            echo "Timeline has no music reference; skipping audio preparation."
+          elif [ -f "public/$MUSIC" ]; then
+            echo "Audio present: public/$MUSIC"
+          elif [ -d "productions/$SLUG" ]; then
+            echo "public/$MUSIC is missing (public/audio is git-ignored) — regenerating free FFmpeg audio for $SLUG"
+            node orchestrator/scripts/rickclips.mjs audio "$SLUG"
+          else
+            echo "public/$MUSIC missing and productions/$SLUG not found; commit the audio file under public/ or fix the timeline."
+            exit 1
+          fi
+
       - name: Render with Remotion (SWANGLE software GL)
         env:
           INPUT_COMPOSITION: ${{ inputs.composition }}
@@ -75,7 +98,8 @@ jobs:
           ARGS=(
             "render" "remotion/index.jsx" "$INPUT_COMPOSITION" "$OUT"
             "--codec=h264" "--crf=${INPUT_CRF}" "--pixel-format=yuv420p"
-            "--concurrency=2" "--gl=swangle" "--jpeg-quality=90"
+            "--image-format=png"
+            "--concurrency=2" "--gl=swangle"
             "--log=error" "--timeout=240000" "--overwrite"
             "--props=${INPUT_PROPS}" "--scale=${INPUT_SCALE}"
           )

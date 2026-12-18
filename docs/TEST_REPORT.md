@@ -1,6 +1,6 @@
 # Test Report — RickClips Cloud Studio
 
-Generated: 2026-12-18 12:10:38 (full run)
+Generated: 2026-12-18 12:28:34 (full run)
 
 **Result: 16/16 tests passed.**
 
@@ -24,22 +24,22 @@ Generated: 2026-12-18 12:10:38 (full run)
 
 | # | Test | Result | Time | Evidence |
 |---|---|---|---|---|
-| 1 | Environment doctor (node/npm/ffmpeg/python/blender/npm install) (`doctor`) | PASS | 9.6s | node, npm, ffmpeg, ffprobe, python, blender, gh (optional), npm install, memory, disk |
-| 2 | Colab notebook is valid nbformat 4 JSON and regenerates (`notebook`) | PASS | 0.9s | 8 cells (6 code), reproducible, JSON valid |
-| 3 | GitHub Actions render.yml parses and targets free runners + swangle (`workflow`) | PASS | 0.9s | workflow_dispatch inputs: composition, props, frames, crf, scale; 7 steps; timeout 45 min |
-| 4 | All canvas2d / threejs / orchestrator modules pass node --check (`js-syntax`) | PASS | 5.2s | 10 modules OK |
-| 5 | Orchestrator new → plan → build on small production "studio-smoke" (`cli-new-plan-build`) | PASS | 2.5s | 6 scenes / 6 captions / 1800 frames; state phase=built; cast=2 |
-| 6 | FFmpeg audio: 64 s music bed + 3 SFX, non-silent, 48 kHz stereo (`audio`) | PASS | 11.2s | bed 64.0s 48kHz stereo, mean_volume -27.1 dB; 4 files written |
-| 7 | Blender headless: build set, Workbench preview, manifest (`blender-build`) | PASS | 125.9s | 79 objects, 35 materials, engine BLENDER_WORKBENCH, 1-1800 @ 30 fps, preview 572 KB |
-| 8 | Blender renders 4 PNG frames; validate_frames passes good set and rejects bad sets (`frame-validate`) | PASS | 73.6s | 4 frames 480x270 rendered; good set PASS; missing/corrupt/blank sets rejected (exit 2) |
-| 9 | Colab package zip + instructions generated (status needs-manual) (`colab-prep`) | PASS | 6.3s | zip 9 entries / 851 KB; status=needs-manual |
-| 10 | SheepIt package: packs assets, validates manifest, zips (status needs-manual) (`sheepit-prep`) | PASS | 133.7s | zip 269 KB; job frames=1-1800 PNG CYCLES 64spp; packed=true; status=needs-manual |
-| 11 | Preview server serves canvas2d and threejs pages (`serve`) | PASS | 1.7s | canvas preview, threejs preview + module served; unknown path 404 |
-| 12 | Remotion TestCard: 90 frames 640x360 H.264 (Canvas 2D pipeline) (`remotion-testcard`) | PASS | 116.1s | 90 frames, 0.17 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/testcard_frame40.png |
-| 13 | Remotion ThreeTest: 30 frames 640x360 with three.js WebGL world (`remotion-threetest`) | PASS | 116.9s | 30 frames, 0.14 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/threetest_frame15.png |
-| 14 | Orchestrator render of 10-frame range (frames 0-9) at 1920x1080 (`production-range-render`) | PASS | 185.8s | 10 frames 1920x1080 h264/yuv420p 0.19 MB, audio=yes, 5 non-blank; still → output/previews/smoke_frame5.png |
-| 15 | verify CLI rejects a 10-frame clip as not a 1800-frame final (`verify-negative`) | PASS | 20.8s | verify CLI FAIL as expected: frames=10, expected 1800 · frames=10 expected=1800 |
-| 16 | status / render_state.json reflect the smoke production (`status`) | PASS | 1.7s | phase=verify-failed (after the intentional verify-negative test; reset to smoke-tested at report end); cloud.colab=needs-manual; cloud.sheepit=needs-manual; state file ok |
+| 1 | Environment doctor (node/npm/ffmpeg/python/blender/npm install) (`doctor`) | PASS | 7.9s | node, npm, ffmpeg, ffprobe, python, blender, gh (optional), npm install, memory, disk |
+| 2 | Colab notebook is valid nbformat 4 JSON and regenerates (`notebook`) | PASS | 0.6s | 8 cells (6 code), reproducible, JSON valid |
+| 3 | GitHub Actions render.yml parses and targets free runners + swangle (`workflow`) | PASS | 0.8s | workflow_dispatch inputs: composition, props, frames, crf, scale; 8 steps; timeout 45 min |
+| 4 | All canvas2d / threejs / orchestrator modules pass node --check (`js-syntax`) | PASS | 4.7s | 10 modules OK |
+| 5 | Orchestrator new → plan → build on small production "studio-smoke" (`cli-new-plan-build`) | PASS | 3.5s | 6 scenes / 6 captions / 1800 frames; state phase=built; cast=2 |
+| 6 | FFmpeg audio: 64 s music bed + 3 SFX, non-silent, 48 kHz stereo (`audio`) | PASS | 7.6s | bed 64.0s 48kHz stereo, mean_volume -27.1 dB; 4 files written |
+| 7 | Blender headless: build set, Workbench preview, manifest (`blender-build`) | PASS | 82.9s | 79 objects, 35 materials, engine BLENDER_WORKBENCH, 1-1800 @ 30 fps, preview 572 KB |
+| 8 | Blender renders 4 PNG frames; validate_frames passes good set and rejects bad sets (`frame-validate`) | PASS | 34.3s | 4 frames 480x270 rendered; good set PASS; missing/corrupt/blank sets rejected (exit 2) |
+| 9 | Colab package zip + instructions generated (status needs-manual) (`colab-prep`) | PASS | 2.7s | zip 9 entries / 850 KB; status=needs-manual |
+| 10 | SheepIt package: packs assets, validates manifest, zips (status needs-manual) (`sheepit-prep`) | PASS | 89.6s | zip 268 KB; job frames=1-1800 PNG CYCLES 64spp; packed=true; status=needs-manual |
+| 11 | Preview server serves canvas2d and threejs pages (`serve`) | PASS | 3.1s | canvas preview, threejs preview + module served; unknown path 404 |
+| 12 | Remotion TestCard: 90 frames 640x360 H.264 (Canvas 2D pipeline) (`remotion-testcard`) | PASS | 172.8s | 90 frames, 0.17 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/testcard_frame40.png |
+| 13 | Remotion ThreeTest: 30 frames 640x360 with three.js WebGL world (`remotion-threetest`) | PASS | 114.8s | 30 frames, 0.14 MB, h264/yuv420p, 5 sampled non-blank; still → output/previews/threetest_frame15.png |
+| 14 | Orchestrator render of 10-frame range (frames 0-9) at 1920x1080 (`production-range-render`) | PASS | 131.8s | 10 frames 1920x1080 h264/yuv420p 0.19 MB, audio=yes, 5 non-blank; still → output/previews/smoke_frame5.png |
+| 15 | verify CLI rejects a 10-frame clip as not a 1800-frame final (`verify-negative`) | PASS | 36.3s | verify CLI FAIL as expected: frames=10, expected 1800 · frames=10 expected=1800 |
+| 16 | status / render_state.json reflect the smoke production (`status`) | PASS | 2.4s | phase=verify-failed (after the intentional verify-negative test; reset to smoke-tested at report end); cloud.colab=needs-manual; cloud.sheepit=needs-manual; state file ok |
 
 ## Visual review stills
 
@@ -124,7 +124,7 @@ No cloud integration is claimed as working until one real recorded run per servi
         "name": "studio-smoke",
         "frames": "1-1800",
         "frameCount": 1800,
-        "bytes": 274994,
+        "bytes": 274855,
         "entries": 3,
         "blend": "studio-smoke_sheepit.blend",
         "packed": true,

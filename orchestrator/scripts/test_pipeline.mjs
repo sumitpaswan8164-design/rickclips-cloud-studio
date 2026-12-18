@@ -146,6 +146,8 @@ async function main() {
       "assert job['runs-on'] == 'ubuntu-latest', job['runs-on']",
       "text = json.dumps(job)",
       "assert '--gl=swangle' in text",
+      "assert '--image-format=png' in text and 'jpeg-quality' not in text",
+      "assert any('Prepare audio assets' in str(s.get('name', '')) for s in job['steps'])",
       "assert 'ubuntu-latest' == job['runs-on']",
       "assert not any('self-hosted' in str(x) or 'gpu' in str(x).lower() and 'runs-on' in str(x) for x in [job.get('runs-on')])",
       "print(json.dumps({'inputs': inputs, 'steps': len(job['steps']), 'timeout': job.get('timeout-minutes')}))",

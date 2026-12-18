@@ -91,9 +91,11 @@ Trigger manually (Actions → render → Run workflow) with inputs:
 gh workflow run render.yml -f composition=RickClipsShort -f props=productions/<slug>/timeline.json -f frames=0-299 -f crf=16 -f scale=1
 ```
 
-The job uses `ubuntu-latest`, Node 22, `npm ci`, renders with
-`--gl=swangle` (software GL; no GPU on free runners), runs `ffprobe`, uploads
-the MP4 as an artifact (14-day retention).
+The job uses `ubuntu-latest`, Node 22, `npm ci`, regenerates generated audio
+if it is missing from the checkout, renders with `--gl=swangle` (software GL;
+no GPU on free runners) and `--image-format=png` (JPEG frames would produce
+`yuvj420p` instead of `yuv420p`), runs `ffprobe`, uploads the MP4 as an artifact
+(14-day retention).
 
 Limits: public repos = free standard-runner minutes (fair use); private repos =
 2,000 min/month shared with other jobs. Standard runners have no GPU; the job
