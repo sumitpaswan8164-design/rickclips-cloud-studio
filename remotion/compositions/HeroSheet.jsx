@@ -7,11 +7,12 @@ import {makeHeroAtlas, HERO_IDS, H_CELL_W, H_CELL_H, H_ATLAS_COLS, H_ATLAS_ROWS}
 export const HeroSheet = () => {
   const props = getInputProps();
   const hero = props.hero || 'doom';
+  const polish = props.polish === true;
   const {width, height} = useVideoConfig();
   const ref = useRef(null);
   const [done, setDone] = useState(false);
   useEffect(() => {
-    const atlas = makeHeroAtlas(hero);
+    const atlas = makeHeroAtlas(hero, {polish});
     const c = ref.current;
     if (!c) return;
     c.width = atlas.canvas.width;
@@ -22,7 +23,7 @@ export const HeroSheet = () => {
     ctx.fillRect(0, 0, c.width, c.height);
     ctx.drawImage(atlas.canvas, 0, 0);
     setDone(true);
-  }, [hero]);
+  }, [hero, polish]);
   return (
     <AbsoluteFill style={{background: '#e8dfc9'}}>
       <canvas ref={ref} style={{width: width, height: height, objectFit: 'contain'}} />

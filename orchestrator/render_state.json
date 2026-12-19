@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "createdAt": "2026-12-18T00:00:00.000Z",
-  "updatedAt": "2026-12-19T05:33:01.893Z",
+  "updatedAt": "2026-12-19T06:21:31.479Z",
   "productions": {
     "studio-smoke": {
       "slug": "studio-smoke",
@@ -422,6 +422,16 @@
           "notes": "All 7 recorded runs succeeded (run #17 6-frame pipeline benchmark; runs #18-#23 six 300-frame chunks); see docs/TEST_REPORT.md"
         }
       }
+    },
+    "my-short-3d-v3": {
+      "slug": "my-short-3d-v3",
+      "createdAt": "2026-12-19T06:21:31.460Z",
+      "audio": {
+        "dir": "public/audio/my-short-3d-v3",
+        "music": "audio/my-short-3d-v3/bed.wav",
+        "seconds": 64
+      },
+      "updatedAt": "2026-12-19T06:21:31.479Z"
     }
   }
 }

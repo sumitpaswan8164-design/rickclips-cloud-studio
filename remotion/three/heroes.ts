@@ -421,7 +421,40 @@ function gokuAura(ctx: any, cx: number, cy: number, rx: number, ry: number, seed
   brushStroke(ctx, outer, 9, { closed: true, seed: seed + 9, min: 0.56, max: 1.7 });
 }
 
-function drawHero(id: HeroId, frame: HeroFrame): HTMLCanvasElement {
+/** Rick's Clips polish pass (v3 only, opt-in): keep the face a 250+ value anchor that takes only a tint, and deepen the ink. */
+function rickPolish(ctx: any, id: HeroId) {
+  const W = H_CELL_W, H = H_CELL_H;
+  const img = ctx.getImageData(0, 0, W, H);
+  const d = img.data;
+  const cx = W * 0.5, cy = H * 0.289, ry = H * 0.128, rx = W * 0.155;
+  const lift = id === "doom" ? 0.46 : 0.64;
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      const i = (y * W + x) * 4;
+      if (d[i + 3] < 32) continue;
+      let r = d[i], g = d[i + 1], b = d[i + 2];
+      const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+      // crisper ink: pull the darks down a touch, keep the painted mid-tones
+      if (lum < 86) { const k = 0.84; r *= k; g *= k; b *= k; }
+      const ex = (x - cx) / rx, ey = (y - cy) / ry;
+      const e2 = ex * ex + ey * ey;
+      if (e2 < 1 && lum > 92) {
+        // face value anchor: bright skin/mask fills climb toward 250+, ink lines and iris stay put
+        const t = (1 - e2) * (1 - e2);
+        const k = lift * t * (0.55 + 0.45 * Math.min(1, lum / 170));
+        r += (255 - r) * k;
+        g += (251 - g) * k;
+        b += (242 - b) * k * 0.75;
+      }
+      d[i] = Math.max(0, Math.min(255, r));
+      d[i + 1] = Math.max(0, Math.min(255, g));
+      d[i + 2] = Math.max(0, Math.min(255, b));
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
+function drawHero(id: HeroId, frame: HeroFrame, polish = false): HTMLCanvasElement {
   const S = SPECS[id];
   const poses = posesFor(id);
   const p = poses[frame] ?? poses.stand;
@@ -1167,10 +1200,11 @@ function drawHero(id: HeroId, frame: HeroFrame): HTMLCanvasElement {
   // ---------------- painterly finish ----------------
   brushHatch(ctx, 0, 0, H_CELL_W, H_CELL_H, 140, seed + 310, "#fff0d2", "#2a170f", 0.085);
   paintFinish(ctx, 0, 0, H_CELL_W, H_CELL_H, seed + 300, 1);
+  if (polish) rickPolish(ctx, id);
   return c;
 }
 
-export function makeHeroAtlas(id: HeroId): { canvas: HTMLCanvasElement; regions: Record<HeroFrame, { x: number; y: number; w: number; h: number }> } {
+export function makeHeroAtlas(id: HeroId, opts?: { polish?: boolean }): { canvas: HTMLCanvasElement; regions: Record<HeroFrame, { x: number; y: number; w: number; h: number }> } {
   const atlas = document.createElement("canvas");
   atlas.width = H_CELL_W * H_ATLAS_COLS;
   atlas.height = H_CELL_H * H_ATLAS_ROWS;
@@ -1178,7 +1212,7 @@ export function makeHeroAtlas(id: HeroId): { canvas: HTMLCanvasElement; regions:
   const regions = {} as Record<HeroFrame, { x: number; y: number; w: number; h: number }>;
   HERO_FRAMES.forEach((fr, i) => {
     const col = i % H_ATLAS_COLS, row = Math.floor(i / H_ATLAS_COLS);
-    ctx.drawImage(drawHero(id, fr), col * H_CELL_W, row * H_CELL_H);
+    ctx.drawImage(drawHero(id, fr, opts?.polish === true), col * H_CELL_W, row * H_CELL_H);
     regions[fr] = { x: col * H_CELL_W, y: row * H_CELL_H, w: H_CELL_W, h: H_CELL_H };
   });
   return { canvas: atlas, regions };

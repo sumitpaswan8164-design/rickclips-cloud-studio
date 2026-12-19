@@ -167,3 +167,49 @@ export function gradeFor(fx: GradeEffect, light: LightTag) {
   if (tag._light !== light) { fx.set(GRADES[light]); tag._light = light; }
   fx.amount = GRADE_STRENGTH[light];
 }
+
+// ── Rick's Clips grade presets (vertical 9:16, measured targets) ─────────────
+// Measured targets: mean ~110, p1≈23.5, p5≈39, p50≈104, p95≈199, ~28.5% <64, 0.5% >250
+// sat median ~116, warm highlights +20, cool shadows −10 (shadow RGB≈35,29,43)
+// grain ~3.8, vignette ~−26 (range −12..−58), one warm + one cool hue pair, no flat sky
+
+export const GRADE_DAY_RICK: GradeParams = {
+  ky: [0.022, 0.11, 0.30, 0.58, 0.84, 0.96, 1],       // lifted toe (p1~23.5), crisp S
+  sat: [1.22, 1.25, 1.22],                             // higher sat for target 116
+  tintS: [-0.015, -0.020],                             // shadows: reduce blue, add warm (shadow RGB≈35,29,43)
+  tintM: [0.002, 0.004],                               // mids: near-neutral
+  tintH: [-0.006, 0.010],                              // highlights: warm +20 (yellow-cream)
+  vig: [0.04, 0.42],                                   // reduced vignette
+};
+
+export const GRADE_DUSK_RICK: GradeParams = {
+  ky: [0.018, 0.10, 0.28, 0.56, 0.83, 0.95, 1],
+  sat: [1.08, 1.12, 1.08],                             // reduced sat
+  tintS: [-0.010, -0.015],                             // shadows: reduce blue-violet
+  tintM: [0.006, 0.004],                               // mids: slight warm
+  tintH: [-0.005, 0.012],                              // highlights: warm orange-cream
+  vig: [0.04, 0.40],                                   // reduced vignette
+};
+
+export const GRADE_NIGHT_RICK: GradeParams = {
+  ky: [0.008, 0.08, 0.22, 0.48, 0.78, 0.94, 1],
+  sat: [1.02, 1.06, 1.02],                             // further reduced sat
+  tintS: [-0.015, 0.005],                              // deep shadows, reduce blue
+  tintM: [0.015, 0.008],                               // mids: indigo
+  tintH: [0.004, 0.001],                               // highlights: moonlit cool
+  vig: [0.01, 0.38],                                   // minimal vignette
+};
+
+export type LightTagRick = "dayRick" | "duskRick" | "nightRick";
+export const GRADES_RICK: Record<LightTagRick, GradeParams> = {
+  dayRick: GRADE_DAY_RICK,
+  duskRick: GRADE_DUSK_RICK,
+  nightRick: GRADE_NIGHT_RICK,
+};
+export const GRADE_STRENGTH_RICK: Record<LightTagRick, number> = { dayRick: 1, duskRick: 1, nightRick: 1 };
+
+export function gradeForRick(fx: GradeEffect, light: LightTagRick) {
+  const tag = fx as unknown as { _light?: string };
+  if (tag._light !== light) { fx.set(GRADES_RICK[light]); tag._light = light; }
+  fx.amount = GRADE_STRENGTH_RICK[light];
+}

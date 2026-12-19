@@ -5,6 +5,7 @@ import {TestCard} from './compositions/TestCard.jsx';
 import {ThreeTest} from './compositions/ThreeTest.jsx';
 import {HeroSheet} from './compositions/HeroSheet.jsx';
 import {Doomsday3D} from './compositions/Doomsday3D.jsx';
+import {Doomsday3DRick} from './compositions/Doomsday3DRick.tsx';
 
 // Output contract: 1920x1080, 30 fps, 1800 frames (60.0 s).
 const Root = () => (
@@ -16,6 +17,14 @@ const Root = () => (
       fps={30}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Doomsday3DRick"
+      component={Doomsday3DRick}
+      durationInFrames={1800}
+      fps={30}
+      width={1080}
+      height={1920}
     />
     <Composition
       id="RickClipsShort"

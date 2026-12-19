@@ -1,0 +1,368 @@
+{
+  "slug": "my-short-3d-v3",
+  "title": "What If Goku Was in Avengers: Doomsday? — Rick-style vertical cut (v3)",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "s1",
+      "kind": "3d",
+      "palette": "day",
+      "title": "Hook: Doom's plan + the Avengers",
+      "from": 0,
+      "to": 300,
+      "weight": 1
+    },
+    {
+      "id": "s2",
+      "kind": "3d",
+      "palette": "day",
+      "title": "Goku arrives — looking for a tournament",
+      "from": 300,
+      "to": 600,
+      "weight": 1
+    },
+    {
+      "id": "s3",
+      "kind": "3d",
+      "palette": "dusk",
+      "title": "Villain speech + 'Are you strong?'",
+      "from": 600,
+      "to": 900,
+      "weight": 1
+    },
+    {
+      "id": "s4",
+      "kind": "3d",
+      "palette": "dusk",
+      "title": "Goku vs Doom — anime clash",
+      "from": 900,
+      "to": 1200,
+      "weight": 1
+    },
+    {
+      "id": "s5",
+      "kind": "3d",
+      "palette": "night",
+      "title": "The machine charges — Goku warms up",
+      "from": 1200,
+      "to": 1500,
+      "weight": 1
+    },
+    {
+      "id": "s6",
+      "kind": "3d",
+      "palette": "night",
+      "title": "Sparring match + snacks payoff",
+      "from": 1500,
+      "to": 1800,
+      "weight": 1
+    }
+  ],
+  "captions": [
+    {
+      "from": 0,
+      "to": 15,
+      "text": "Doctor Doom"
+    },
+    {
+      "from": 15,
+      "to": 30,
+      "text": "had a"
+    },
+    {
+      "from": 30,
+      "to": 45,
+      "text": "plan to"
+    },
+    {
+      "from": 45,
+      "to": 60,
+      "text": "end every"
+    },
+    {
+      "from": 60,
+      "to": 75,
+      "text": "universe"
+    },
+    {
+      "from": 315,
+      "to": 330,
+      "text": "Then Goku"
+    },
+    {
+      "from": 330,
+      "to": 345,
+      "text": "showed up"
+    },
+    {
+      "from": 345,
+      "to": 360,
+      "text": "looking for"
+    },
+    {
+      "from": 360,
+      "to": 375,
+      "text": "a tournament"
+    },
+    {
+      "from": 615,
+      "to": 630,
+      "text": "Doom gave"
+    },
+    {
+      "from": 630,
+      "to": 645,
+      "text": "a very"
+    },
+    {
+      "from": 645,
+      "to": 660,
+      "text": "long villain"
+    },
+    {
+      "from": 660,
+      "to": 675,
+      "text": "speech"
+    },
+    {
+      "from": 756,
+      "to": 771,
+      "text": "Goku asked"
+    },
+    {
+      "from": 771,
+      "to": 786,
+      "text": "one question"
+    },
+    {
+      "from": 786,
+      "to": 801,
+      "text": "Are you strong"
+    },
+    {
+      "from": 915,
+      "to": 930,
+      "text": "Doom said"
+    },
+    {
+      "from": 930,
+      "to": 945,
+      "text": "yes that"
+    },
+    {
+      "from": 945,
+      "to": 960,
+      "text": "was his"
+    },
+    {
+      "from": 960,
+      "to": 975,
+      "text": "first mistake"
+    },
+    {
+      "from": 1058,
+      "to": 1073,
+      "text": "Avengers had"
+    },
+    {
+      "from": 1073,
+      "to": 1088,
+      "text": "a six-step"
+    },
+    {
+      "from": 1088,
+      "to": 1103,
+      "text": "plan Goku"
+    },
+    {
+      "from": 1103,
+      "to": 1118,
+      "text": "had one"
+    },
+    {
+      "from": 1118,
+      "to": 1133,
+      "text": "punch"
+    },
+    {
+      "from": 1215,
+      "to": 1230,
+      "text": "Doom's machine"
+    },
+    {
+      "from": 1230,
+      "to": 1245,
+      "text": "needed ten"
+    },
+    {
+      "from": 1245,
+      "to": 1260,
+      "text": "minutes to"
+    },
+    {
+      "from": 1260,
+      "to": 1275,
+      "text": "charge"
+    },
+    {
+      "from": 1356,
+      "to": 1371,
+      "text": "Goku warmed"
+    },
+    {
+      "from": 1371,
+      "to": 1386,
+      "text": "up The"
+    },
+    {
+      "from": 1386,
+      "to": 1401,
+      "text": "machine did"
+    },
+    {
+      "from": 1401,
+      "to": 1416,
+      "text": "not survive"
+    },
+    {
+      "from": 1515,
+      "to": 1530,
+      "text": "Doom's Doomsday"
+    },
+    {
+      "from": 1530,
+      "to": 1545,
+      "text": "became a"
+    },
+    {
+      "from": 1545,
+      "to": 1560,
+      "text": "sparring match"
+    },
+    {
+      "from": 1640,
+      "to": 1655,
+      "text": "sparring match"
+    },
+    {
+      "from": 1655,
+      "to": 1670,
+      "text": "Goku charges"
+    },
+    {
+      "from": 1670,
+      "to": 1685,
+      "text": "impact"
+    },
+    {
+      "from": 1685,
+      "to": 1700,
+      "text": "Doom slumps"
+    },
+    {
+      "from": 1700,
+      "to": 1715,
+      "text": "group joins"
+    },
+    {
+      "from": 1715,
+      "to": 1730,
+      "text": "four heroes"
+    },
+    {
+      "from": 1730,
+      "to": 1745,
+      "text": "lineup push"
+    },
+    {
+      "from": 1745,
+      "to": 1769,
+      "text": "payoff confetti"
+    },
+    {
+      "from": 1769,
+      "to": 1800,
+      "text": "final frame"
+    }
+  ],
+  "audio": {
+    "music": "audio/my-short-3d-v3/bed.wav",
+    "musicVolume": 0.8,
+    "sfx": [
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 316,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short-3d-v3/hit.wav",
+        "from": 930,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short-3d-v3/hit.wav",
+        "from": 1000,
+        "duration": 12,
+        "volume": 0.6
+      },
+      {
+        "src": "audio/my-short-3d-v3/hit.wav",
+        "from": 1028,
+        "duration": 12,
+        "volume": 0.5
+      },
+      {
+        "src": "audio/my-short-3d-v3/hit.wav",
+        "from": 1168,
+        "duration": 12,
+        "volume": 0.65
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1215,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1290,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1310,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1395,
+        "duration": 12,
+        "volume": 0.45
+      },
+      {
+        "src": "audio/my-short-3d-v3/thud.wav",
+        "from": 1460,
+        "duration": 16,
+        "volume": 0.65
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1650,
+        "duration": 12,
+        "volume": 0.4
+      },
+      {
+        "src": "audio/my-short-3d-v3/pop.wav",
+        "from": 1769,
+        "duration": 12,
+        "volume": 0.5
+      }
+    ]
+  }
+}
