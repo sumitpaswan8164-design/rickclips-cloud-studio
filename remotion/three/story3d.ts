@@ -14,7 +14,6 @@ export const HITS = [930, 1000, 1075, 1150];
 export const POPS = [310, 1215, 1310, 1395, 1650];
 
 export type V3 = [number, number, number];
-type C3 = [number, number, number];
 
 const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
 const smooth = (x: number) => { const u = clamp01(x); return u * u * (3 - 2 * u); };
@@ -263,16 +262,16 @@ function scene4(f: number): SceneOut {
     },
   ];
   const bursts: Burst[] = [];
-  const hitB = (h: number, x: number, y: number, size: number, life: number) => {
+  const hitB = (h: number, x: number, y: number, size: number, life: number, halo: number) => {
     const d = f - h;
     if (d < 0 || d >= life) return;
     bursts.push({ x, y, z: 6.35, t: d / life, size, color: [1, 0.97, 0.86], alpha: 0.98, seed: h * 0.013 });
-    bursts.push({ x, y: y - 0.15, z: 6.3, t: Math.min(1, (d + 1) / (life + 2)), size: size * 1.6, color: [1, 0.69, 0.27], alpha: 0.88, seed: h * 0.021 + 0.7 });
+    bursts.push({ x: x + 0.25, y: y - 0.15, z: 6.3, t: Math.min(1, (d + 1) / (life + 2)), size: size * halo, color: [1, 0.69, 0.27], alpha: 0.8, seed: h * 0.021 + 0.7 });
   };
-  hitB(930, 1.8, 6.0, 10.5, 11);
-  hitB(1000, 2.2, 6.0, 11.5, 11);
-  hitB(1075, 2.3, 6.3, 12.5, 13);
-  hitB(1150, 3.2, 6.3, 14.5, 14);
+  hitB(930, 2.3, 6.0, 10.0, 11, 1.5);
+  hitB(1000, 2.7, 6.0, 11.0, 11, 1.5);
+  hitB(1075, 2.4, 6.3, 12.0, 13, 1.3);
+  hitB(1150, 3.3, 6.3, 13.5, 14, 1.25);
   return { cast, bursts, clockPulse: 0, corePulse: 0 };
 }
 
