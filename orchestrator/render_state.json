@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "createdAt": "2026-12-18T00:00:00.000Z",
-  "updatedAt": "2026-12-18T14:25:27.619Z",
+  "updatedAt": "2026-12-19T04:05:31.442Z",
   "productions": {
     "studio-smoke": {
       "slug": "studio-smoke",
@@ -353,6 +353,16 @@
           "notes": "All 10 recorded runs succeeded after workflow fixes; see docs/TEST_REPORT.md"
         }
       }
+    },
+    "my-short-3d": {
+      "slug": "my-short-3d",
+      "createdAt": "2026-12-19T04:05:31.439Z",
+      "audio": {
+        "dir": "public/audio/my-short-3d",
+        "music": "audio/my-short-3d/bed.wav",
+        "seconds": 64
+      },
+      "updatedAt": "2026-12-19T04:05:31.441Z"
     }
   }
 }

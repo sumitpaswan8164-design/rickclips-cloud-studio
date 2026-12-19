@@ -1,0 +1,13 @@
+{
+  "slug": "my-short-3d",
+  "title": "What If Goku Was in Avengers: Doomsday?",
+  "idea": "3D remake: Blender-built Doomstadt loaded in three.js with Emu-War-style painted hero cards (Dr. Doom, Goku, Captain America, Thor); 60 s, 1920x1080.",
+  "seconds": 60,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "frames": 1800,
+  "createdAt": "2026-12-18 13:06:22",
+  "remakeOf": "my-short",
+  "look": "blender-3d-world + three.js + emu-war painted billboards"
+}

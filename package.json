@@ -13,8 +13,11 @@
     "render:testcard": "remotion render remotion/index.jsx TestCard output/previews/testcard.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=1 --gl=angle --log=error"
   },
   "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
     "@remotion/cli": "4.0.549",
     "@remotion/three": "4.0.549",
+    "postprocessing": "6.39.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549",

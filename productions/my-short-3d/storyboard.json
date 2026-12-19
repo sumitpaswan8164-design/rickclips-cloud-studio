@@ -1,0 +1,61 @@
+{
+  "slug": "my-short",
+  "idea": "What if Goku from Dragon Ball was in Avengers: Doomsday",
+  "title": "What If Goku Was in Avengers: Doomsday?",
+  "beats": [
+    {
+      "id": "s1",
+      "scene": "s1",
+      "kind": "canvas",
+      "palette": "day",
+      "title": "Hook: Doom's big plan",
+      "action": "Doom grandstands with a glowing green orb while Cap (round shield) and Thor (hammer) stare him down in a painted day-lit town square.",
+      "frames": "0-299"
+    },
+    {
+      "id": "s2",
+      "scene": "s2",
+      "kind": "3d",
+      "palette": "day",
+      "title": "Setup: a wild Goku appears",
+      "action": "Push in on the 3D town. Goku (spiky hair, orange gi) pops in centre stage, grinning and looking for a tournament bracket. Doom freezes; Cap peeks from the left.",
+      "frames": "300-599"
+    },
+    {
+      "id": "s3",
+      "scene": "s3",
+      "kind": "canvas",
+      "palette": "dusk",
+      "title": "Escalation: the monologue",
+      "action": "Dusk backdrop. Doom delivers a long villain speech with his orb raised. Goku listens politely, then leans in with one question. Cap facepalms behind his shield.",
+      "frames": "600-899"
+    },
+    {
+      "id": "s4",
+      "scene": "s4",
+      "kind": "3d",
+      "palette": "dusk",
+      "title": "Turn: one punch",
+      "action": "Pan across the 3D town at dusk. Goku powers up with a golden aura and shouts; Doom answers with his orb. Cap holds the six-step plan between them.",
+      "frames": "900-1199"
+    },
+    {
+      "id": "s5",
+      "scene": "s5",
+      "kind": "canvas",
+      "palette": "night",
+      "title": "Twist: warm-up break",
+      "action": "Night backdrop. Doom's machine starts its ten-minute countdown. Goku treats it as a warm-up break and bounces in a golden aura; the machine does not survive.",
+      "frames": "1200-1499"
+    },
+    {
+      "id": "s6",
+      "scene": "s6",
+      "kind": "3d",
+      "palette": "night",
+      "title": "Payoff: snacks",
+      "action": "Pull back on the 3D town at night. Doom stands off to the side, done with everything. Goku beams centre stage while Cap and Thor eat popcorn.",
+      "frames": "1500-1799"
+    }
+  ]
+}
