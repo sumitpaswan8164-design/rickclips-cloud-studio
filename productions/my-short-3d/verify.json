@@ -1,0 +1,113 @@
+{
+  "slug": "my-short-3d",
+  "video": "output/final/my-short-3d_gha_full.mp4",
+  "verifiedAt": "2026-12-19 05:24:55",
+  "ok": true,
+  "probe": {
+    "ok": true,
+    "frames": 1800,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "pixFmt": "yuv420p",
+    "codec": "h264",
+    "duration": 60,
+    "sizeMB": 58.23,
+    "hasAudio": true
+  },
+  "qualityWarnings": [],
+  "frameCheck": {
+    "ok": true,
+    "video": "C:\\Users\\hp\\Desktop\\RickClips-Cloud-Studio\\output\\final\\my-short-3d_gha_full.mp4",
+    "info": {
+      "ok": true,
+      "frames": 1800,
+      "nb_frames_declared": "1800",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "r_frame_rate": "30/1",
+      "duration": 60,
+      "size_mb": 58.23,
+      "has_audio": true,
+      "audio_codec": "aac"
+    },
+    "samples": [
+      {
+        "frame": 0,
+        "mean": 99.72,
+        "std": 54.22,
+        "blank": false
+      },
+      {
+        "frame": 164,
+        "mean": 100.02,
+        "std": 55.27,
+        "blank": false
+      },
+      {
+        "frame": 327,
+        "mean": 100.78,
+        "std": 54.59,
+        "blank": false
+      },
+      {
+        "frame": 491,
+        "mean": 100.24,
+        "std": 56.61,
+        "blank": false
+      },
+      {
+        "frame": 654,
+        "mean": 94.69,
+        "std": 60.08,
+        "blank": false
+      },
+      {
+        "frame": 818,
+        "mean": 96.93,
+        "std": 62.63,
+        "blank": false
+      },
+      {
+        "frame": 981,
+        "mean": 89.05,
+        "std": 61.22,
+        "blank": false
+      },
+      {
+        "frame": 1145,
+        "mean": 96.57,
+        "std": 63.96,
+        "blank": false
+      },
+      {
+        "frame": 1308,
+        "mean": 63.36,
+        "std": 57.11,
+        "blank": false
+      },
+      {
+        "frame": 1472,
+        "mean": 61.42,
+        "std": 50.53,
+        "blank": false
+      },
+      {
+        "frame": 1635,
+        "mean": 54.72,
+        "std": 49.35,
+        "blank": false
+      },
+      {
+        "frame": 1799,
+        "mean": 52.24,
+        "std": 45.94,
+        "blank": false
+      }
+    ],
+    "frame_analysis_available": true,
+    "problems": []
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "createdAt": "2026-12-18T00:00:00.000Z",
-  "updatedAt": "2026-12-19T04:05:31.442Z",
+  "updatedAt": "2026-12-19T05:33:01.893Z",
   "productions": {
     "studio-smoke": {
       "slug": "studio-smoke",
@@ -362,7 +362,66 @@
         "music": "audio/my-short-3d/bed.wav",
         "seconds": 64
       },
-      "updatedAt": "2026-12-19T04:05:31.441Z"
+      "updatedAt": "2026-12-19T05:24:55.587Z",
+      "phase": "verified",
+      "verify": {
+        "ok": true,
+        "video": "output/final/my-short-3d_gha_full.mp4",
+        "frames": 1800,
+        "duration": 60,
+        "sizeMB": 58.23,
+        "hasAudio": true,
+        "warnings": [],
+        "sampled": 12,
+        "problems": []
+      },
+      "render": {
+        "finalPath": "output/final/my-short-3d_gha_full.mp4",
+        "composition": "Doomsday3D",
+        "props": "productions/my-short-3d/timeline.json",
+        "chunks": [
+          "0-299",
+          "300-599",
+          "600-899",
+          "900-1199",
+          "1200-1499",
+          "1500-1799"
+        ]
+      },
+      "cloud": {
+        "githubActions": {
+          "status": "working",
+          "service": "GitHub Actions (free public repo standard runners)",
+          "repo": "https://github.com/sumitpaswan8164-design/rickclips-cloud-studio",
+          "workflow": ".github/workflows/render.yml",
+          "recordedAt": "2026-12-19",
+          "benchmarkRunId": 50443650222,
+          "runIds": [
+            50443650222,
+            50444427538,
+            50444436525,
+            50444444592,
+            50444452780,
+            50444461834,
+            50444472244
+          ],
+          "testRunIds": [
+            50443650222
+          ],
+          "finalChunkRunIds": {
+            "0-299": 50444427538,
+            "300-599": 50444436525,
+            "600-899": 50444444592,
+            "900-1199": 50444452780,
+            "1200-1499": 50444461834,
+            "1500-1799": 50444472244
+          },
+          "finalPath": "output/final/my-short-3d_gha_full.mp4",
+          "finalSha256": "976131185A2D0D6C3D9194FBA939CD0C536FA05E3E55FCAA55C61BC4CE827A07",
+          "finalBytes": 61060961,
+          "notes": "All 7 recorded runs succeeded (run #17 6-frame pipeline benchmark; runs #18-#23 six 300-frame chunks); see docs/TEST_REPORT.md"
+        }
+      }
     }
   }
 }
